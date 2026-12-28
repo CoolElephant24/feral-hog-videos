@@ -1,0 +1,1 @@
+import {open} from './cap.mjs';import fs from 'fs';process.env.QW=270;process.env.QH=480;const{p,close}=await open();fs.writeFileSync('shots.json',JSON.stringify(await p.evaluate(()=>SHOTS)));await close();process.exit(0)

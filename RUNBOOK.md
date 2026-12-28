@@ -1,0 +1,95 @@
+# Feral Hog Animations: daily Short runbook
+
+One run = one finished 3D cartoon Short, checked, then posted publicly to YouTube and TikTok. If a check fails and can't be fixed, post nothing and say why.
+
+## Channel rules (set by the owner)
+- Format: "If [disaster] happens while you're on/at [everyday place], do NOT [instinct]". US audience and US settings.
+- The hog is in every video as a funny easter egg, usually calm and eating chips. The lead is the hero in the orange puffer and teal beanie.
+- Never write "how many times did you spot the hog" or any hog-count line in a title, caption or description.
+- Voice: ElevenLabs Liam with light acting tags. More emotion, never over the top. Do not switch voices.
+- Post straight to public.
+- 61 to 75 seconds, 1080x1920, 30 fps. TikTok's rewards programme needs more than 60 seconds.
+- Humour without gore. Nobody is shown injured or dead.
+- Every video needs its own set, story, jokes and hog gag. Never reskin an old one: YouTube demonetises repetitive, mass-produced content.
+- Free tools only. Do not use Composio for posting, only for the voice and sound effects.
+
+## 0. Set up
+Clone this branch into a work folder (`git clone -b kit https://github.com/CoolElephant24/feral-hog-videos feral-hog-videos`), attach the repo with push access (`add_repo`, access push), copy the kit into a separate folder and work there. `npm i three@0.188 esbuild`. Python needs numpy, scipy, soundfile, opencv-python-headless (`pip install --break-system-packages` whatever is missing). Quick test: copy `examples/elevator.scene.js` to `scene.js` and `examples/elevator.timing.json` to `timing.json`, run `bash build.sh && QW=540 QH=960 node cap.mjs still 1,30`, and look at `st/000.jpg`.
+
+## 1. Pick the idea
+Open `ideas.json`, take the first with `"done": false`. Check Chime's recent posts so the same topic never goes out twice, and that nothing has already been posted today by this task.
+
+## 2. Check the safety advice
+Search for the advice in at least two reliable sources (government agency, fire service, manufacturer, university). If they disagree with the idea, fix the script. If the advice is not solid, skip to the next idea. People may act on these videos.
+
+## 3. Script (about 190 to 205 words)
+Hook line in the first 3 seconds = the full "If ... do NOT ..." line. Then: why the instinct feels right, what goes wrong if you do it (biggest visual gag here), the real steps as "One. Two. Three.", a second common mistake with a "Don't!" beat, a four-part recap, and an ending ("Because remember...") that runs straight back into the first line. Short sentences, a joke every 5 to 8 seconds, spoken English.
+
+## 4. Voice and sound effects
+`COMPOSIO_MULTI_EXECUTE_TOOL` with `sync_response_to_workbench: true` and `_save_result_to_file: true`:
+- `ELEVENLABS_SYNTHESIZE_TIMESTAMPED_SPEECH`: voice_id `TX3LPaxmHKxFdv7VOQHJ`, model_id `eleven_v3`, output_format `mp3_44100_128`, seed 21, voice_settings `{stability 0.5, similarity_boost 0.8, use_speaker_boost true}`. Tags such as [urgent] [amused] [excited] [deadpan] [serious] [relieved] [playful], about one every one or two sentences.
+- `ELEVENLABS_GENERATE_SOUND_EFFECTS` (text, duration_seconds, prompt_influence) for 3 to 5 effects the video needs.
+
+This workspace can't download from Composio, so bring the audio over as text. In `COMPOSIO_REMOTE_WORKBENCH`:
+```python
+import glob,subprocess,base64,json,os
+try: import imageio_ffmpeg
+except ImportError: subprocess.run("pip install -q imageio-ffmpeg",shell=True); import imageio_ffmpeg
+FF=imageio_ffmpeg.get_ffmpeg_exe()
+sh=lambda c: print((lambda r:(r.stdout+r.stderr)[-1500:])(subprocess.run(c,shell=True,capture_output=True,text=True)))
+def ch(i): print('@@'+B64[i*39500:(i+1)*39500]+'@@')
+F=max(glob.glob('/mnt/files/mex/*.json'),key=os.path.getmtime); d=json.load(open(F)); sh("rm -rf /tmp/q; mkdir -p /tmp/q/e")
+nm=['voice','sfx1','sfx2']   # same order as the tools in the call
+for n,r in zip(nm,d['results']):
+    x=r['response']; print(n,x.get('successful'),str(x.get('error'))[:200])
+    if n=='voice': open('/tmp/q/voice.mp3','wb').write(base64.b64decode(x['data']['audio_base64'])); json.dump(x['data']['alignment'],open('/tmp/q/e/align.json','w'))
+    else: sh(f"curl -s -o /tmp/q/{n}.mp3 '{x['data']['file']['s3url']}'")
+    sh(f"{FF} -v error -y -i /tmp/q/{n}.mp3 -ac 1 -c:a libopus -b:a {34 if n=='voice' else 32}k /tmp/q/e/{n}.ogg")
+sh("cd /tmp/q && tar cf - e | xz -9 > q.txz; md5sum q.txz")
+B64=base64.b64encode(open('/tmp/q/q.txz','rb').read()).decode(); print(-(-len(B64)//39500),'chunks')
+```
+Then call `ch(0)`, `ch(1)` ... each in its own call with `_save_result_to_file: true`, and rebuild here: `python3 join2.py <chunks> q.txz && md5sum q.txz && tar xf q.txz`. The md5 must match. Move the new effects from `e/` to `sfx/`, keeping `e/voice.ogg` and `e/align.json`.
+
+`python3 prep.py 64` trims pauses to a 64-second read and writes `voice.wav` and `timing.json`. It snaps words to the real speech onsets; use the times it prints.
+
+## 5. Scene
+`engine.js` holds the renderer, characters, faces, hog, effects, camera easing, whip-pans, captions and stickers. Do not redraw those. Write a new `scene.js`; `examples/elevator.scene.js` shows the whole pattern (set, props, `base(t)`, poses, shots, `start()`), and `examples/gas-pump.scene.js` has an outdoor set with cars, buildings and snow to borrow from.
+- `shot(cue('phrase')-D,'whip'|'cut',[[u,[camera],[look at],fov,ease],...],(s,u,d,t)=>{...},{still:1})`. s = seconds into the shot, u = 0 to 1, t = video time.
+- About 35 to 42 shots, one every 1 to 2 seconds. Every camera move uses an ease (smooth, settle, snap, slow, io), never linear.
+- Heads sit at y about 1.5. The caption covers a band 12% below centre: keep faces and the key action above it.
+- Overlays: `ov.tag`, `ov.badge`, `ov.flash`, `ov.shake`, `ov.draw=X=>mark(X,true|false,k)`, `ov.sun` for the light direction.
+- The last shot must end on the same pose and camera as frame 0.
+- `cue()` needs the words as spoken, without punctuation.
+
+Bundle with `bash build.sh`. Playwright's Chromium is already in the workspace (see `cap.mjs`).
+
+## 6. Look before rendering
+`QW=540 QH=960 node cap.mjs still mid 2` then `python3 sheet.py 20`, and open every `sh*.jpg`. Fix: faces dark or covered by props or captions, body parts cut off, things floating or poking through, camera inside a wall, hog missing, shots that don't read in one glance. Repeat until clean, then check frame 0 against the last frame.
+
+## 7. Render
+```
+N = floor(dur*30); write jobs.txt as "start end seg/NN.mp4", about 14 parts
+nohup xargs -a jobs.txt -P 2 -L 1 node cap.mjs seg > render.log 2>&1 &
+```
+Runs 10 to 20 minutes. Do not touch `bundle.js` meanwhile; wait in the foreground with sleeps under 10 minutes. Meanwhile write `cues.py` and run `node shots.mjs && python3 mix.py`. Then `bash finish.sh <name>` joins, normalises to -14 LUFS, makes `<name>.mp4` under 50 MB (Chime's limit) and runs the frame check. Look at its contact sheets `f0.jpg` and `f1.jpg`.
+
+Must be true before posting: 1080x1920, 30 fps, 61 to 75 s, no duplicate frames outside the still "Don't" shot, about -14 LUFS, under 50 MB, contact sheets look right.
+
+## 8. Post
+1. Put the video alone on the `videos` branch (it only hands the file to Chime): `bash push_video.sh <name> <repo folder>`. It replaces the previous day's file, so the repo stays small. Link: `https://raw.githubusercontent.com/CoolElephant24/feral-hog-videos/videos/<name>.mp4`
+2. Chime `post_now`, channel YouTube: title under 70 characters, `text` = description, `privacy: "public"`, `made_for_kids: false`, media = the link, and an `idempotency_key`.
+3. Chime `post_now`, channel TikTok: `text` = caption with 4 or 5 hashtags, same link, `tiktok: {who_can_see:"everyone", comments:true, duet:true, stitch:true, ai_generated:true, promotes:"none"}`, and its own `idempotency_key`.
+4. If a reply is slow or says it is still posting, check `get_status`. Never call `post_now` twice for the same video and channel until `get_status` and `list_posts` show it did not go out.
+5. Confirm both live links.
+
+Description: one line repeating the hook, the real steps in short lines, a note that official advice comes first, then 3 to 5 hashtags. No hog-count line.
+
+## 9. Save
+On the `kit` branch: set the idea to `"done": true` with the date and both links, save the scene as `examples/<name>.scene.js`, commit and push. Add a line to "Lessons" if something went wrong and got solved. When fewer than 5 ideas are left, add 10 new ones in the same format, scored on hook, US money and visual.
+
+## Lessons
+- Roof, ceiling, cables: turn `castShadow` off, or faces go dark.
+- Floating papers and drops in front of a face look like bugs. Keep props beside or behind people.
+- `hog.put()` resets only position and yaw; reset `rotation.z` yourself after flipping the hog.
+- Flames look flat and red unless the outer layers are BackSide (already in the engine).
+- `eleven_v3` word times can be off by half a second; `prep.py` corrects them.

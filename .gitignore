@@ -1,0 +1,8 @@
+node_modules
+e
+seg
+st
+*.mp4
+*.wav
+*.txz
+bundle.js
