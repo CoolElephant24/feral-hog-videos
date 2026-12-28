@@ -30,7 +30,10 @@
   "hook": "If a train is coming while you're stuck on a railroad crossing, do NOT run the way it's heading",
   "do_instead": "Get out, run toward the train but angled away from the tracks",
   "score": 28,
-  "done": false,
+  "done": true,
+  "date": "2026-12-28",
+  "youtube": "scheduled in Chime for 1 PM, post b361a3f0",
+  "tiktok": "scheduled in Chime for 1 PM, post a7dc498c",
   "cold_open": "Your car just died. On the train tracks!"
  },
  {

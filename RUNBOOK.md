@@ -101,3 +101,7 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - `hog.put()` resets only position and yaw; reset `rotation.z` yourself after flipping the hog.
 - Flames look flat and red unless the outer layers are BackSide (already in the engine).
 - `eleven_v3` word times can be off by half a second; `prep.py` corrects them.
+- In `scene.js`, `c` is reused by every shot, so never read `c` inside a shot's draw function: it holds the last shot's time. Use `cue('phrase')-t+s`, or a `const` worked out before the shot.
+- `join2.py` looks in `/tmp/claude-tool-results`. If the saved results are elsewhere (`/root/.claude/projects/.../tool-results/`), read each chunk file by its id, in order, then check the md5.
+- A rider hides behind a horse seen head-on: turn the horse to about 0.9 and turn the rider's head back to the camera.
+- Censor a swear in `timing.json` after `prep.py` ("shit!" to "sh*t!").
