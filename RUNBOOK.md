@@ -1,5 +1,7 @@
 # Feral Hog Animations: daily Short runbook
 
+Three runs a day (10:41 AM, 1:41 PM and 4:41 PM Denver), one Short each, for the 1 PM, 4 PM and 7 PM slots.
+
 One run = one finished 3D cartoon Short, checked, then posted publicly to YouTube and TikTok. If a check fails and can't be fixed, post nothing and say why.
 
 ## Channel rules (set by the owner)
@@ -17,7 +19,7 @@ One run = one finished 3D cartoon Short, checked, then posted publicly to YouTub
 Clone this branch into a work folder (`git clone -b kit https://github.com/CoolElephant24/feral-hog-videos feral-hog-videos`), attach the repo with push access (`add_repo`, access push), copy the kit into a separate folder and work there. `npm i three@0.188 esbuild`. Python needs numpy, scipy, soundfile, opencv-python-headless (`pip install --break-system-packages` whatever is missing). Quick test: copy `examples/elevator.scene.js` to `scene.js` and `examples/elevator.timing.json` to `timing.json`, run `bash build.sh && QW=540 QH=960 node cap.mjs still 1,30`, and look at `st/000.jpg`.
 
 ## 1. Pick the idea
-Open `ideas.json`, take the first with `"done": false`. Check Chime's recent posts so the same topic never goes out twice, and that nothing has already been posted today by this task.
+Open `ideas.json`, take the first with `"done": false`. Check Chime's recent and upcoming posts so the same topic never goes out twice, and that this run's slot is not already filled. Mark the idea `"claimed": "<date and slot>"` and push `kit` straight away, so another run can't pick it. An idea claimed by a run that posted nothing may be used again the next day. Prefer an idea whose setting differs from the last three videos.
 
 ## 2. Check the safety advice
 Search for the advice in at least two reliable sources (government agency, fire service, manufacturer, university). If they disagree with the idea, fix the script. If the advice is not solid, skip to the next idea. People may act on these videos.
@@ -77,15 +79,15 @@ Must be true before posting: 1080x1920, 30 fps, 61 to 75 s, no duplicate frames 
 
 ## 8. Post
 1. Put the video alone on the `videos` branch (it only hands the file to Chime): `bash push_video.sh <name> <repo folder>`. It replaces the previous day's file, so the repo stays small. Link: `https://raw.githubusercontent.com/CoolElephant24/feral-hog-videos/videos/<name>.mp4`
-2. Chime `post_now`, channel YouTube: title under 70 characters, `text` = description, `privacy: "public"`, `made_for_kids: false`, media = the link, and an `idempotency_key`.
-3. Chime `post_now`, channel TikTok: `text` = caption with 4 or 5 hashtags, same link, `tiktok: {who_can_see:"everyone", comments:true, duet:true, stitch:true, ai_generated:true, promotes:"none"}`, and its own `idempotency_key`.
+2. Slot times: 1:00, 4:00 or 7:00 PM Denver. Ready 10 or more minutes early: Chime `schedule_post` for the slot. Late: `post_now`. Channel YouTube: title under 70 characters, `text` = description, `privacy: "public"`, `made_for_kids: false`, media = the link, and an `idempotency_key`.
+3. The same for channel TikTok: `text` = caption with 4 or 5 hashtags, same link, `tiktok: {who_can_see:"everyone", comments:true, duet:true, stitch:true, ai_generated:true, promotes:"none"}`, and its own `idempotency_key`.
 4. If a reply is slow or says it is still posting, check `get_status`. Never call `post_now` twice for the same video and channel until `get_status` and `list_posts` show it did not go out.
 5. Confirm both live links.
 
 Description: one line repeating the hook, the real steps in short lines, a note that official advice comes first, then 3 to 5 hashtags. No hog-count line.
 
 ## 9. Save
-On the `kit` branch: set the idea to `"done": true` with the date and both links, save the scene as `examples/<name>.scene.js`, commit and push. Add a line to "Lessons" if something went wrong and got solved. When fewer than 5 ideas are left, add 10 new ones in the same format, scored on hook, US money and visual.
+On the `kit` branch (`git pull --rebase` first, another run may have pushed): set the idea to `"done": true` with the date and both links, save the scene as `examples/<name>.scene.js`, commit and push. Add a line to "Lessons" if something went wrong and got solved. When fewer than 9 ideas are left, add 10 new ones in the same format, scored on hook, US money and visual.
 
 ## Lessons
 - Roof, ceiling, cables: turn `castShadow` off, or faces go dark.
