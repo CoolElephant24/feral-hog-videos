@@ -5,7 +5,7 @@ Three runs a day (10:41 AM, 1:41 PM and 4:41 PM Denver), one Short each, for the
 One run = one finished 3D cartoon Short, checked, then posted publicly to YouTube and TikTok. If a check fails and can't be fixed, post nothing and say why.
 
 ## Channel rules (set by the owner)
-- Format: "If [disaster] happens while you're on/at [everyday place], do NOT [instinct]". US audience and US settings.
+- Format: a cold open that talks straight at the viewer (see step 3), then "[disaster] at [everyday place], do NOT [instinct]". Some videos can be a funny "can you actually do this?" question instead, such as the hog ride. US audience and US settings.
 - The hog is in every video as a funny easter egg, usually calm and eating chips. The lead is the hero in the orange puffer and teal beanie.
 - Never write "how many times did you spot the hog" or any hog-count line in a title, caption or description.
 - Voice: ElevenLabs Liam with light acting tags. More emotion, never over the top. Do not switch voices.
@@ -25,7 +25,13 @@ Open `ideas.json`, take the first with `"done": false`. Check Chime's recent and
 Search for the advice in at least two reliable sources (government agency, fire service, manufacturer, university). If they disagree with the idea, fix the script. If the advice is not solid, skip to the next idea. People may act on these videos.
 
 ## 3. Script (about 190 to 205 words)
-Hook line in the first 3 seconds = the full "If ... do NOT ..." line. Then: why the instinct feels right, what goes wrong if you do it (biggest visual gag here), the real steps as "One. Two. Three.", a second common mistake with a "Don't!" beat, a four-part recap, and an ending ("Because remember...") that runs straight back into the first line. Short sentences, a joke every 5 to 8 seconds, spoken English.
+**Hook (owner's request, 27 December 2026).** Do not open with "If...". Open with a cold open of 3 to 8 words that drops the viewer into it, as if it is happening to them right now: "You're drunk as shit!", "Your burrito is on fire!", "The ocean just left." Shouted or deadpan, funny or alarming, understood with no context, with the matching visual already happening in frame 0. The "do NOT" line follows by about second 4. Each idea in `ideas.json` has a `cold_open`; use it or beat it. Never open two videos the same way.
+
+**Swearing.** Allowed for a laugh, one mild swear in a video at most ("shit", "damn", "dumbass"), and not in every video. No f-word, no slurs. Say it out loud but show it as "sh*t" in the on-screen caption, because the opening frame can become the thumbnail. Never swear in a title, description, TikTok caption or hashtag: YouTube limits ads for that.
+
+**Drunk or high topics.** TikTok keeps videos that show heavy drinking or talk about drugs out of the For You feed. So the character is already drunk (wobbly, dizzy face): never show drinking, bottles or drugs. Skip "high" topics. Adults only, and the joke always lands on "get a ride".
+
+Then: why the instinct feels right, what goes wrong if you do it (biggest visual gag here), the real steps as "One. Two. Three.", a second common mistake with a "Don't!" beat, a four-part recap, and an ending ("Because remember...") that runs straight back into the first line. Short sentences, a joke every 5 to 8 seconds, spoken English.
 
 ## 4. Voice and sound effects
 `COMPOSIO_MULTI_EXECUTE_TOOL` with `sync_response_to_workbench: true` and `_save_result_to_file: true`:
@@ -84,7 +90,7 @@ Must be true before posting: 1080x1920, 30 fps, 61 to 75 s, no duplicate frames 
 4. If a reply is slow or says it is still posting, check `get_status`. Never call `post_now` twice for the same video and channel until `get_status` and `list_posts` show it did not go out.
 5. Confirm both live links.
 
-Description: one line repeating the hook, the real steps in short lines, a note that official advice comes first, then 3 to 5 hashtags. No hog-count line.
+Description: one line repeating the hook, the real steps in short lines, a note that official advice comes first (for law topics: "laws vary by state, not legal advice"), then 3 to 5 hashtags. No hog-count line.
 
 ## 9. Save
 On the `kit` branch (`git pull --rebase` first, another run may have pushed): set the idea to `"done": true` with the date and both links, save the scene as `examples/<name>.scene.js`, commit and push. Add a line to "Lessons" if something went wrong and got solved. When fewer than 9 ideas are left, add 10 new ones in the same format, scored on hook, US money and visual.

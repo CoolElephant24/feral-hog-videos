@@ -10,32 +10,51 @@
   "tiktok": "https://www.tiktok.com/@feralhogtv/video/7724123994537889037"
  },
  {
+  "name": "drunk-hog-ride",
+  "hook": "You're drunk as shit! And your ride home is a hog. Can you legally ride it?",
+  "cold_open": "You're drunk as shit!",
+  "do_instead": "Don't ride anything. Call a rideshare, a friend or a cab",
+  "score": 29,
+  "done": false,
+  "title_idea": "Can You Get a DUI on a Hog? 🐗🚔",
+  "notes": [
+   "The owner's own idea. The hog is the co-star here, not just the easter egg.",
+   "Beats: outside a bar at closing time, hero wobbling, keys already taken away, the hog is standing there like a taxi. 'It's not a car, so it's legal, right?' Then the law depends on the state: a map gag with two different answers. Twist: a 'hog' is also a Harley, and that one is a motor vehicle, so it's a DUI anywhere. Second mistake: even where a DUI law skips animals, police can still arrest you for being drunk in public, and the hog never agreed to this. Ending: both in the back of a rideshare, the hog gives five stars. Loops back to 'You're drunk as shit!'",
+   "Leads to verify in primary sources before use (statute or court ruling, not blogs, which contradict each other): Kentucky KRS 189.520 bans operating a vehicle that is not a motor vehicle while impaired; Utah Supreme Court, State v. Blowers (1986), held the DUI law gave no fair notice that it covered horses; Montana's vehicle definition excludes animal power. Those are about horses, so never claim a law or case about hogs unless you find one. Say 'horse' for the law and joke that nobody wrote one for hogs.",
+   "No drinking on screen, no bottles, no real rideshare or motorcycle brand logos."
+  ]
+ },
+ {
   "name": "train-crossing",
   "hook": "If a train is coming while you're stuck on a railroad crossing, do NOT run the way it's heading",
   "do_instead": "Get out, run toward the train but angled away from the tracks",
   "score": 28,
-  "done": false
+  "done": false,
+  "cold_open": "Your car just died. On the train tracks!"
  },
  {
   "name": "power-line-car",
   "hook": "If a power line falls while you're in your car, do NOT step out",
   "do_instead": "Stay in, call 911; if it's on fire, jump clear and shuffle away",
   "score": 28,
-  "done": false
+  "done": false,
+  "cold_open": "There's a live wire on your car!"
  },
  {
   "name": "tornado-highway",
   "hook": "If a tornado hits while you're on the highway, do NOT hide under an overpass",
   "do_instead": "Get to a sturdy building; last resort, a low ditch",
   "score": 27,
-  "done": false
+  "done": false,
+  "cold_open": "That's a tornado. And you're in a minivan."
  },
  {
   "name": "car-in-lake",
   "hook": "If your car goes into a lake while you're driving home, do NOT open the door",
   "do_instead": "Seatbelt off, window down, climb out right away",
   "score": 27,
-  "done": false
+  "done": false,
+  "cold_open": "Your car is a submarine now!"
  },
  {
   "name": "falling-elevator",
@@ -52,97 +71,111 @@
   "hook": "If your plane lands on water while you're on vacation, do NOT inflate your life vest inside",
   "do_instead": "Inflate it as you leave the plane",
   "score": 26,
-  "done": false
+  "done": false,
+  "cold_open": "Your vacation just landed in the ocean!"
  },
  {
   "name": "gas-smell-home",
   "hook": "If you smell gas while you're at home, do NOT touch the light switch",
   "do_instead": "Walk out, call from outside",
   "score": 25,
-  "done": false
+  "done": false,
+  "cold_open": "Your house is about to explode!"
  },
  {
   "name": "hurricane-eye",
   "hook": "If a hurricane suddenly goes calm while you're at home, do NOT go outside",
   "do_instead": "It may be the eye, so stay sheltered",
   "score": 25,
-  "done": false
+  "done": false,
+  "cold_open": "The hurricane stopped. That's the bad news."
  },
  {
   "name": "tire-blowout",
   "hook": "If your tire blows while you're on the interstate, do NOT slam the brakes",
   "do_instead": "Hold the wheel straight, ease off the gas",
   "score": 24,
-  "done": false
+  "done": false,
+  "cold_open": "Your tire just exploded at seventy!"
  },
  {
   "name": "ocean-pulls-back",
   "hook": "If the ocean pulls back while you're at the beach, do NOT walk out to look",
   "do_instead": "Head for high ground immediately",
   "score": 24,
-  "done": false
+  "done": false,
+  "cold_open": "The ocean just left. You should too!"
  },
  {
   "name": "microwave-fire",
   "hook": "If the microwave catches fire while you're in the kitchen, do NOT open the door",
   "do_instead": "Keep it shut, unplug it if safe",
   "score": 24,
-  "done": false
+  "done": false,
+  "cold_open": "Your burrito is on fire!"
  },
  {
   "name": "coaster-stops",
   "hook": "If the roller coaster stops while you're at the top, do NOT unbuckle",
   "do_instead": "Stay strapped in, wait for staff",
   "score": 23,
-  "done": false
+  "done": false,
+  "cold_open": "You're stuck two hundred feet up!"
  },
  {
   "name": "rip-current",
   "hook": "If a rip current grabs you while you're at the beach, do NOT swim straight back",
   "do_instead": "Float, then swim parallel to shore",
   "score": 22,
-  "done": false
+  "done": false,
+  "cold_open": "The ocean is stealing you right now!"
  },
  {
   "name": "frozen-lake",
   "hook": "If the ice breaks while you're on a frozen lake, do NOT keep going forward",
   "do_instead": "Turn back the way you came, kick, roll away",
   "score": 22,
-  "done": false
+  "done": false,
+  "cold_open": "You just fell through the ice, dumbass!"
  },
  {
   "name": "grease-fire",
   "hook": "If grease catches fire while you're cooking dinner, do NOT throw water on it",
   "do_instead": "Heat off, slide a lid over it",
   "score": 21,
-  "done": false
+  "done": false,
+  "cold_open": "Your dinner is trying to kill you!"
  },
  {
   "name": "blizzard-highway",
   "hook": "If a blizzard traps you while you're on the highway, do NOT walk for help",
   "do_instead": "Stay with the car, keep the exhaust clear of snow",
   "score": 21,
-  "done": false
+  "done": false,
+  "cold_open": "Congrats, you live in your car now!"
  },
  {
   "name": "earthquake-store",
   "hook": "If an earthquake hits while you're at the grocery store, do NOT run outside",
   "do_instead": "Drop, cover, hold on, away from shelves",
   "score": 21,
-  "done": false
+  "done": false,
+  "cold_open": "Aisle five is trying to kill you!"
  },
  {
   "name": "subway-smoke",
   "hook": "If smoke fills the tunnel while you're on the subway, do NOT jump onto the tracks",
   "do_instead": "Follow the crew, because the third rail may be live",
   "score": 20,
-  "done": false
+  "done": false,
+  "cold_open": "That's smoke. And you're underground!"
  },
  {
   "name": "concert-crowd",
   "hook": "If the crowd surges while you're at a concert, do NOT push back",
   "do_instead": "Arms up at your chest, move diagonally with the flow",
   "score": 19,
-  "done": false
+  "done": false,
+  "cold_open": "You can't move your arms. That's bad."
  }
 ]
