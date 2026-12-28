@@ -4,7 +4,10 @@
   "hook": "If a fire starts while you're at a gas pump, do NOT pull the nozzle out",
   "do_instead": "Leave it in, back away, alert the attendant",
   "score": 29,
-  "done": true
+  "done": true,
+  "date": "2026-12-27",
+  "youtube": "https://www.youtube.com/watch?v=kgoNYbTXvOg",
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7724123994537889037"
  },
  {
   "name": "train-crossing",
@@ -39,7 +42,10 @@
   "hook": "If your elevator suddenly drops while you're at work, do NOT jump",
   "do_instead": "Lie flat on your back, cover your head",
   "score": 26,
-  "done": true
+  "done": true,
+  "date": "2026-12-27",
+  "youtube": "https://www.youtube.com/shorts/ttBWVcO9eq8",
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7724138356715621646"
  },
  {
   "name": "plane-water-landing",
