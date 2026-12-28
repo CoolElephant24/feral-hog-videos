@@ -18,7 +18,10 @@ sosh=butter(2,85,'high',fs=sr,output='sos');v=sosfilt(sosh,v);v/=np.abs(v).max()
 # compress
 def comp(x,th=.16,r=3.2):
     e=np.sqrt(np.convolve(x**2,np.ones(960)/960,'same'))+1e-6;g=np.where(e>th,(e/th)**(1/r-1),1);return x*g
-v=comp(v);v=v/np.abs(v).max()*.82
+# lift quietly acted phrases (up to +9 dB) so effects can't bury them
+def level(x,tgt=.16,mx=2.8):
+    w=int(.45*sr);e=np.sqrt(np.convolve(x**2,np.hanning(w)/np.hanning(w).sum(),'same'))+1e-5;g=np.clip((tgt/e)**.75,.8,mx);g=np.where(e<.012,1,g);k=int(.12*sr);return x*np.convolve(g,np.ones(k)/k,'same')
+v=level(v);v/=np.abs(v).max();v=comp(v);v=v/np.abs(v).max()*.82
 rng=np.random.default_rng(3)
 fx=np.zeros(N)
 def add(x,t,g=1):
@@ -75,5 +78,6 @@ mg=np.full(N,.26)
 for a,b,vol in dips: mg[int(a*sr):int(b*sr)]=vol
 mg=np.convolve(mg,np.ones(1200)/1200,'same');mus=mu*mg*duck
 f=int(.03*sr);mus[-f:]*=np.linspace(1,0,f);fx[-f:]*=np.linspace(1,0,f);mus[:f]*=np.linspace(0,1,f)
+fx*=np.clip(1-.5*np.convolve(np.clip(e/.1,0,1),np.ones(2400)/2400,'same'),.5,1)  # effects dip under the voice
 x=v+fx+mus;x=np.tanh(x*1.15)/np.tanh(1.15);sf.write('mix.wav',np.stack([x,x],1).astype(np.float32),sr,subtype='PCM_16')
 print('mixed',round(N/sr,2),{k:(round(len(x)/sr,2),round(peak(x),2)) for k,x in fxs.items()})

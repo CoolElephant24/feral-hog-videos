@@ -1,5 +1,5 @@
 import json,glob,os,re,base64,sys
-fs=sorted(glob.glob('/tmp/claude-tool-results/*/toolu_*.txt'),key=os.path.getmtime);P=[]
+fs=sorted(glob.glob('/tmp/claude-tool-results/*/toolu_*.txt')+glob.glob('/root/.claude/projects/*/*/tool-results/toolu_*.txt'),key=os.path.getmtime);P=[]
 for f in fs:
     try: s=json.load(open(f))['data'].get('stdout','')
     except Exception: continue
