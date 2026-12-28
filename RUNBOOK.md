@@ -1,6 +1,6 @@
 # Feral Hog Animations: daily Short runbook
 
-Three runs a day (10:41 AM, 1:41 PM and 4:41 PM Denver), one Short each, for the 1 PM, 4 PM and 7 PM slots of the next day.
+Three runs a night (1:41, 3:41 and 5:41 AM Denver), one Short each, for the 1 PM, 4 PM and 7 PM slots of the same day.
 
 One run = one finished 3D cartoon Short, checked, then posted publicly to YouTube and TikTok. If a check fails and can't be fixed, post nothing and say why.
 
@@ -19,7 +19,7 @@ One run = one finished 3D cartoon Short, checked, then posted publicly to YouTub
 Clone this branch into a work folder (`git clone -b kit https://github.com/CoolElephant24/feral-hog-videos feral-hog-videos`), attach the repo with push access (`add_repo`, access push), copy the kit into a separate folder and work there. `npm i three@0.188 esbuild`. Python needs numpy, scipy, soundfile, opencv-python-headless (`pip install --break-system-packages` whatever is missing). Quick test: copy `examples/elevator.scene.js` to `scene.js` and `examples/elevator.timing.json` to `timing.json`, run `bash build.sh && QW=540 QH=960 node cap.mjs still 1,30`, and look at `st/000.jpg`.
 
 ## 1. Pick the idea
-Open `ideas.json`, take the first with `"done": false`. Check Chime's recent and upcoming posts so the same topic never goes out twice, and that this run's slot is not already filled. Mark the idea `"claimed": "<date and slot>"` and push `kit` straight away, so another run can't pick it. An idea claimed by a run that posted nothing may be used again the next day. Prefer an idea whose setting differs from the last three videos.
+Open `ideas.json`, take the first with `"done": false`. Check Chime's recent and upcoming posts so the same topic never goes out twice, and that this run's slot is not already filled. Mark the idea `"claimed": "<date and slot>"` and push `kit` straight away, so another run can't pick it. An idea claimed by a run that posted nothing may be used again the next day. Posts made by hand by the owner also count as posted. Prefer an idea whose setting differs from the last three videos.
 
 ## 2. Check the safety advice
 Search for the advice in at least two reliable sources (government agency, fire service, manufacturer, university). If they disagree with the idea, fix the script. If the advice is not solid, skip to the next idea. People may act on these videos.
@@ -85,21 +85,21 @@ Must be true before posting: 1080x1920, 30 fps, 61 to 75 s, no duplicate frames 
 
 ## 8. Post
 
-**Both channels go out tomorrow, at the same time (owner's request, 28 December 2026).** Today's runs make tomorrow's videos. Chime shares one daily pool of YouTube uploads between all its users; it ran out by 4 PM Denver on 28 December, and it refills at midnight Pacific (1 AM Denver). So YouTube uploads privately just after 1 AM and turns public at the same minute TikTok posts:
+**Both channels go public the same day at the same time (owner's request, 28 December 2026).** Chime shares one daily pool of YouTube uploads between all its users; it ran out by 4 PM Denver on 28 December, and it refills at midnight Pacific (1 AM Denver). So the runs happen at night: YouTube uploads privately as soon as the video is ready, while the pool is fresh, and turns public at the minute TikTok posts.
 
-| This run's slot | YouTube `local_datetime` (tomorrow) | YouTube `publish_at` (tomorrow) | TikTok `local_datetime` (tomorrow) |
-|---|---|---|---|
-| 1 PM | 01:10 | 13:00 | 13:00 |
-| 4 PM | 01:15 | 16:00 | 16:00 |
-| 7 PM | 01:20 | 19:00 | 19:00 |
+| This run | YouTube | TikTok `local_datetime` |
+|---|---|---|
+| 1:41 AM | `post_now` with `publish_at` today 13:00 | today 13:00 |
+| 3:41 AM | `post_now` with `publish_at` today 16:00 | today 16:00 |
+| 5:41 AM | `post_now` with `publish_at` today 19:00 | today 19:00 |
 
-Use `schedule_post` for both, never `post_now`. At the start of each run, look in Chime for held posts. If a YouTube post is held for "YouTube is busy", move it with `edit_post` to the next free 1 AM window (01:25 or later) with a `publish_at` that day at a time no other video uses, and if its TikTok post hasn't gone out yet, move that to the same time. Never make a second post for it.
+If a run is so late that its slot has passed or is under 15 minutes away, use the next free hour before 21:00 for both. If YouTube is held because "YouTube is busy", keep TikTok at its slot, move the held post with `edit_post` to 01:10 AM tomorrow with `publish_at` tomorrow 10:00, and tell the owner. Never make a second post for the same video.
 
 1. Put the video alone on the `videos` branch (it only hands the file to Chime): `bash push_video.sh <name> <repo folder>`. It replaces the previous day's file, so the repo stays small. Link: `https://raw.githubusercontent.com/CoolElephant24/feral-hog-videos/videos/<name>.mp4`
-2. Channel YouTube: Chime `schedule_post` with the times from the table above, never `post_now`: title under 70 characters, `text` = description, `privacy: "public"`, `made_for_kids: false`, media = the link, and an `idempotency_key`.
+2. Channel YouTube: Chime `post_now` with the `publish_at` from the table above: title under 70 characters, `text` = description, `privacy: "public"`, `made_for_kids: false`, media = the link, and an `idempotency_key`.
 3. Channel TikTok: `schedule_post` with the time from the table above: `text` = caption with 4 or 5 hashtags, same link, `tiktok: {who_can_see:"everyone", comments:true, duet:true, stitch:true, ai_generated:true, promotes:"none"}`, and its own `idempotency_key`.
 4. If a reply is slow or says it is still posting, check `get_status`. Never call `post_now` twice for the same video and channel until `get_status` and `list_posts` show it did not go out.
-5. Confirm that both are scheduled for tomorrow at the same public time. Log both links later, when a run sees them live.
+5. Confirm that YouTube has uploaded and goes public at the slot time, and that TikTok is scheduled for the same time. Log both links later, when a run sees them live.
 
 Description: one line repeating the hook, the real steps in short lines, a note that official advice comes first (for law topics: "laws vary by state, not legal advice"), then 3 to 5 hashtags. No hog-count line.
 
@@ -120,4 +120,4 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - People inside a car: turn the car nose-on to the camera (within about 0.4 rad), camera slightly above, roof `castShadow` off, or pillars hide the faces.
 - Aim the camera low (look y about 0.7 to 0.8) when the hog is the subject, so its eyes sit above the caption.
 - Straight-sided flat-top cylinders read as desert buttes; waisted ones look like cooling towers.
-- Chime's shared YouTube quota can run out in the afternoon: upload after 1 AM Denver with `publish_at` (see step 8).
+- Chime's shared YouTube quota can run out in the afternoon: upload at night with `publish_at` (see step 8).
