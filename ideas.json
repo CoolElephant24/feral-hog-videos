@@ -34,7 +34,8 @@
   "do_instead": "Get out, run toward the train but angled away from the tracks",
   "score": 28,
   "done": false,
-  "cold_open": "Your car just died. On the train tracks!"
+  "cold_open": "Your car just died. On the train tracks!",
+  "claimed": "2026-12-28 4 PM slot"
  },
  {
   "name": "power-line-car",
