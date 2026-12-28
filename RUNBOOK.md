@@ -1,6 +1,6 @@
 # Feral Hog Animations: daily Short runbook
 
-Three runs a day (10:41 AM, 1:41 PM and 4:41 PM Denver), one Short each, for the 1 PM, 4 PM and 7 PM slots.
+Three runs a day (10:41 AM, 1:41 PM and 4:41 PM Denver), one Short each, for the 1 PM, 4 PM and 7 PM slots of the next day.
 
 One run = one finished 3D cartoon Short, checked, then posted publicly to YouTube and TikTok. If a check fails and can't be fixed, post nothing and say why.
 
@@ -85,21 +85,21 @@ Must be true before posting: 1080x1920, 30 fps, 61 to 75 s, no duplicate frames 
 
 ## 8. Post
 
-**YouTube goes up the next day (since 28 December 2026).** Chime shares one daily pool of YouTube uploads between all its users. It ran out by 4 PM Denver on 28 December and the train video was held. The pool refills at midnight Pacific (1 AM Denver). So never upload to YouTube during the day. Every YouTube post is scheduled to upload just after 1 AM Denver tomorrow and goes public tomorrow at this run's slot time:
+**Both channels go out tomorrow, at the same time (owner's request, 28 December 2026).** Today's runs make tomorrow's videos. Chime shares one daily pool of YouTube uploads between all its users; it ran out by 4 PM Denver on 28 December, and it refills at midnight Pacific (1 AM Denver). So YouTube uploads privately just after 1 AM and turns public at the same minute TikTok posts:
 
-| This run's slot | Chime `local_datetime` (tomorrow) | `publish_at` (tomorrow) |
-|---|---|---|
-| 1 PM | 01:10 | 13:00 |
-| 4 PM | 01:15 | 16:00 |
-| 7 PM | 01:20 | 19:00 |
+| This run's slot | YouTube `local_datetime` (tomorrow) | YouTube `publish_at` (tomorrow) | TikTok `local_datetime` (tomorrow) |
+|---|---|---|---|
+| 1 PM | 01:10 | 13:00 | 13:00 |
+| 4 PM | 01:15 | 16:00 | 16:00 |
+| 7 PM | 01:20 | 19:00 | 19:00 |
 
-TikTok is not affected: it still goes out today at the slot time. At the start of each run, also look in Chime for held posts. If a YouTube post is held for "YouTube is busy", move it with `edit_post` to the next free 1 AM window (01:25 or later) with a `publish_at` that day at a time no other video uses. Never `post_now` it and never make a second post for it.
+Use `schedule_post` for both, never `post_now`. At the start of each run, look in Chime for held posts. If a YouTube post is held for "YouTube is busy", move it with `edit_post` to the next free 1 AM window (01:25 or later) with a `publish_at` that day at a time no other video uses, and if its TikTok post hasn't gone out yet, move that to the same time. Never make a second post for it.
 
 1. Put the video alone on the `videos` branch (it only hands the file to Chime): `bash push_video.sh <name> <repo folder>`. It replaces the previous day's file, so the repo stays small. Link: `https://raw.githubusercontent.com/CoolElephant24/feral-hog-videos/videos/<name>.mp4`
 2. Channel YouTube: Chime `schedule_post` with the times from the table above, never `post_now`: title under 70 characters, `text` = description, `privacy: "public"`, `made_for_kids: false`, media = the link, and an `idempotency_key`.
-3. Channel TikTok, today at 1:00, 4:00 or 7:00 PM Denver. Ready 10 or more minutes early: `schedule_post` for the slot. Late: `post_now`. Settings: `text` = caption with 4 or 5 hashtags, same link, `tiktok: {who_can_see:"everyone", comments:true, duet:true, stitch:true, ai_generated:true, promotes:"none"}`, and its own `idempotency_key`.
+3. Channel TikTok: `schedule_post` with the time from the table above: `text` = caption with 4 or 5 hashtags, same link, `tiktok: {who_can_see:"everyone", comments:true, duet:true, stitch:true, ai_generated:true, promotes:"none"}`, and its own `idempotency_key`.
 4. If a reply is slow or says it is still posting, check `get_status`. Never call `post_now` twice for the same video and channel until `get_status` and `list_posts` show it did not go out.
-5. Confirm that TikTok is scheduled or live, and that YouTube is scheduled for the right two times. Log the YouTube link later, when a run sees it live.
+5. Confirm that both are scheduled for tomorrow at the same public time. Log both links later, when a run sees them live.
 
 Description: one line repeating the hook, the real steps in short lines, a note that official advice comes first (for law topics: "laws vary by state, not legal advice"), then 3 to 5 hashtags. No hog-count line.
 
