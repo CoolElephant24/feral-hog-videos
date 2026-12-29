@@ -135,3 +135,8 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - `dt('biggest',c,1)`: words that also appear earlier in the script need the index inside a shot too, or overlays show from the first frame.
 - Tsunami advice (checked 29 December 2026 with Ready.gov, weather.gov, Cal OES): leave without waiting for a warning, 100 ft up or 1 mile inland, on foot if possible, first wave may not be the biggest, stay out until officials say it's safe. The sea does not always pull back first.
 - Keep the camera well inside handrails and posts: during a whip-pan they fill the lens as a white flash. A big number in the `dup.py` jumps list (over 100) usually means that. Fix the shot, re-render only its segment, run `finish.sh` again.
+- Scales and offsets set inside one shot leak into later shots, and a segment render starts fresh, so stills and video can differ. Reset every scale you touch in `base()` (see `examples/power-line-car.scene.js`).
+- A small last audio chunk is printed inline instead of saved to a file: pad it, `print('#14@@'+chunk+'@@'+' '*39000)`, and `join3.py` finds it.
+- After `prep.py`, merge "nine one one" to "911" in `timing.json` so the caption and `cue('911')` read well.
+- Seat the hog in a car high enough to show the snout, with its snack to the side, not in front of its face.
+- Downed line advice (checked 29 December 2026 with OSHA, ESFI, California PUC, Tucson Electric Power): stay in the car, call 911, others 35 ft back, out only for fire or smoke, jump clear with feet together, never touch car and ground at once, shuffle without lifting the feet. OSHA, ESFI and the PUC say shuffle; TEP also allows hopping.

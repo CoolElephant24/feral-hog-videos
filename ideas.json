@@ -45,9 +45,12 @@
   "hook": "If a power line falls while you're in your car, do NOT step out",
   "do_instead": "Stay in, call 911; if it's on fire, jump clear and shuffle away",
   "score": 28,
-  "done": false,
+  "done": true,
   "cold_open": "There's a live wire on your car!",
-  "claimed": "2026-12-29 7 PM slot"
+  "claimed": "2026-12-29 7 PM slot",
+  "date": "2026-12-29",
+  "youtube": "https://www.youtube.com/shorts/0-W_L6YnBN0",
+  "tiktok": "scheduled in Chime for 2026-12-29 19:00 (post d3d56845), add the link once live"
  },
  {
   "name": "tornado-highway",
