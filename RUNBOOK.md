@@ -125,3 +125,8 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - Two round balloons on a chest look like something else. Build inflated vests from stacked sideways tubes.
 - An airplane only fits a vertical frame seen from the front quarter, about 25 degrees off its nose.
 - Ceilings turn brown under the hemisphere light: use `B()` (unlit) for them.
+- `cue('yes')` finds the first match in the whole script, not in the shot. For repeated words pass the index or a longer phrase, or recap marks pop up early.
+- Audio chunks can be fetched in parallel: print `'#<i>@@'+chunk+'@@'` and rebuild with `python3 join3.py <count> q.txz`.
+- Start the render with `setsid nohup ... < /dev/null &` in a call of its own. A command that times out kills the render with it.
+- When the hog sits in a chair, put the chair closer to the camera than the hero, so its face lands under the caption and not behind it.
+- Gas advice: sources disagree on opening windows (FDNY says open, National Grid and Indiana say don't), so leave windows out.

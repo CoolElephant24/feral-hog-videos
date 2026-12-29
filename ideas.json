@@ -83,7 +83,7 @@
   "claimed": "2026-12-28 7 PM slot",
   "date": "2026-12-28",
   "youtube": "owner uploads by hand",
-  "tiktok": "scheduled in Chime for 2026-12-28 19:00 (post 5a5866c7), add the link once live",
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7724540164931980558",
   "cold_open": "Your vacation just landed in the ocean!"
  },
  {
@@ -91,9 +91,12 @@
   "hook": "If you smell gas while you're at home, do NOT touch the light switch",
   "do_instead": "Walk out, call from outside",
   "score": 25,
-  "done": false,
+  "done": true,
   "cold_open": "Your house is about to explode!",
-  "claimed": "2026-12-29 1 PM slot"
+  "claimed": "2026-12-29 1 PM slot",
+  "date": "2026-12-29",
+  "youtube": "uploading in Chime, public 2026-12-29 13:00 (post 66a5c7bb), add the link once live",
+  "tiktok": "scheduled in Chime for 2026-12-29 13:00 (post b319f37a), add the link once live"
  },
  {
   "name": "hurricane-eye",
