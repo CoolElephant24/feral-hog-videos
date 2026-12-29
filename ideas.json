@@ -46,7 +46,8 @@
   "do_instead": "Stay in, call 911; if it's on fire, jump clear and shuffle away",
   "score": 28,
   "done": false,
-  "cold_open": "There's a live wire on your car!"
+  "cold_open": "There's a live wire on your car!",
+  "claimed": "2026-12-29 7 PM slot"
  },
  {
   "name": "tornado-highway",
