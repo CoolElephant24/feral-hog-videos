@@ -92,7 +92,8 @@
   "do_instead": "Walk out, call from outside",
   "score": 25,
   "done": false,
-  "cold_open": "Your house is about to explode!"
+  "cold_open": "Your house is about to explode!",
+  "claimed": "2026-12-29 1 PM slot"
  },
  {
   "name": "hurricane-eye",
