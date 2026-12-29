@@ -120,7 +120,8 @@
   "do_instead": "Head for high ground immediately",
   "score": 24,
   "done": false,
-  "cold_open": "The ocean just left. You should too!"
+  "cold_open": "The ocean just left. You should too!",
+  "claimed": "2026-12-29 4 PM slot"
  },
  {
   "name": "microwave-fire",
