@@ -130,3 +130,8 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - Start the render with `setsid nohup ... < /dev/null &` in a call of its own. A command that times out kills the render with it.
 - When the hog sits in a chair, put the chair closer to the camera than the hero, so its face lands under the caption and not behind it.
 - Gas advice: sources disagree on opening windows (FDNY says open, National Grid and Indiana say don't), so leave windows out.
+- The vertical frame is narrow: two characters side by side need to stand within about 1.4 units of each other, with the camera 6 units back. Lower the look-at point (about y 0.6 to 0.9) to lift faces above the caption.
+- A prop held in a tilted hand: copy the arm's quaternion, invert it and give it to the prop, so signs stay upright. Hold signs at waist height or they hide the face.
+- `dt('biggest',c,1)`: words that also appear earlier in the script need the index inside a shot too, or overlays show from the first frame.
+- Tsunami advice (checked 29 December 2026 with Ready.gov, weather.gov, Cal OES): leave without waiting for a warning, 100 ft up or 1 mile inland, on foot if possible, first wave may not be the biggest, stay out until officials say it's safe. The sea does not always pull back first.
+- Keep the camera well inside handrails and posts: during a whip-pan they fill the lens as a white flash. A big number in the `dup.py` jumps list (over 100) usually means that. Fix the shot, re-render only its segment, run `finish.sh` again.
