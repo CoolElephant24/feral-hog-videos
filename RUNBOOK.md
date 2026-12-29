@@ -121,3 +121,7 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - Aim the camera low (look y about 0.7 to 0.8) when the hog is the subject, so its eyes sit above the caption.
 - Straight-sided flat-top cylinders read as desert buttes; waisted ones look like cooling towers.
 - Chime's shared YouTube quota can run out in the afternoon: upload at night with `publish_at` (see step 8).
+- Never use the shared `c` inside a draw function, `dt('word',c)` included: wrap `shot` so it sets `c` back to that shot's own start (see `examples/plane-water-landing.scene.js`).
+- Two round balloons on a chest look like something else. Build inflated vests from stacked sideways tubes.
+- An airplane only fits a vertical frame seen from the front quarter, about 25 degrees off its nose.
+- Ceilings turn brown under the hemisphere light: use `B()` (unlit) for them.

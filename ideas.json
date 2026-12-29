@@ -79,8 +79,11 @@
   "hook": "If your plane lands on water while you're on vacation, do NOT inflate your life vest inside",
   "do_instead": "Inflate it as you leave the plane",
   "score": 26,
-  "done": false,
+  "done": true,
   "claimed": "2026-12-28 7 PM slot",
+  "date": "2026-12-28",
+  "youtube": "owner uploads by hand",
+  "tiktok": "scheduled in Chime for 2026-12-28 19:00 (post 5a5866c7), add the link once live",
   "cold_open": "Your vacation just landed in the ocean!"
  },
  {
