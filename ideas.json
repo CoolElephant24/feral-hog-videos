@@ -50,7 +50,7 @@
   "claimed": "2026-12-29 7 PM slot",
   "date": "2026-12-29",
   "youtube": "https://www.youtube.com/shorts/0-W_L6YnBN0",
-  "tiktok": "scheduled in Chime for 2026-12-29 19:00 (post d3d56845), add the link once live"
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7724911516159331598"
  },
  {
   "name": "tornado-highway",
@@ -100,7 +100,7 @@
   "claimed": "2026-12-29 1 PM slot",
   "date": "2026-12-29",
   "youtube": "https://www.youtube.com/shorts/nUavwXrmSD0",
-  "tiktok": "scheduled in Chime for 2026-12-29 13:00 (post b319f37a), add the link once live"
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7724818821638393101"
  },
  {
   "name": "hurricane-eye",
@@ -128,7 +128,7 @@
   "claimed": "2026-12-29 4 PM slot",
   "date": "2026-12-29",
   "youtube": "https://www.youtube.com/shorts/d2WJs-0AY6o",
-  "tiktok": "scheduled in Chime for 2026-12-29 16:00 (post 053e7697), add the link once live"
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7724864973079448846"
  },
  {
   "name": "microwave-fire",
@@ -160,7 +160,8 @@
   "do_instead": "Turn back the way you came, kick, roll away",
   "score": 22,
   "done": false,
-  "cold_open": "You just fell through the ice, dumbass!"
+  "cold_open": "You just fell through the ice, dumbass!",
+  "claimed": "2026-12-30 1 PM slot"
  },
  {
   "name": "grease-fire",
