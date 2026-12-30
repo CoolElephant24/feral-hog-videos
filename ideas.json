@@ -136,7 +136,8 @@
   "do_instead": "Keep it shut, unplug it if safe",
   "score": 24,
   "done": false,
-  "cold_open": "Your burrito is on fire!"
+  "cold_open": "Your burrito is on fire!",
+  "claimed": "2026-12-30 4 PM slot"
  },
  {
   "name": "coaster-stops",
