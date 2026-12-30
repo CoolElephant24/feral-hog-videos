@@ -159,9 +159,12 @@
   "hook": "If the ice breaks while you're on a frozen lake, do NOT keep going forward",
   "do_instead": "Turn back the way you came, kick, roll away",
   "score": 22,
-  "done": false,
+  "done": true,
   "cold_open": "You just fell through the ice, dumbass!",
-  "claimed": "2026-12-30 1 PM slot"
+  "claimed": "2026-12-30 1 PM slot",
+  "date": "2026-12-30",
+  "youtube": "https://www.youtube.com/shorts/_pxEMmp8908",
+  "tiktok": "scheduled in Chime for 2026-12-30 13:00 (post 72f5b568), add the link once live"
  },
  {
   "name": "grease-fire",

@@ -140,3 +140,9 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - After `prep.py`, merge "nine one one" to "911" in `timing.json` so the caption and `cue('911')` read well.
 - Seat the hog in a car high enough to show the snout, with its snack to the side, not in front of its face.
 - Downed line advice (checked 29 December 2026 with OSHA, ESFI, California PUC, Tucson Electric Power): stay in the car, call 911, others 35 ft back, out only for fire or smoke, jump clear with feet together, never touch car and ground at once, shuffle without lifting the feet. OSHA, ESFI and the PUC say shuffle; TEP also allows hopping.
+- Ice advice (checked 30 December 2026 with Minnesota DNR and North Dakota Game and Fish): control your breathing, keep winter clothes on, turn back the way you came, arms on the ice and kick, roll away without standing, get warm, get medical care. Others: call 911, reach or throw, don't run out. 4 inches of clear ice minimum on foot, and ice is never 100% safe.
+- Water in a flat surface: cut real holes in the ground sheet (`sheet()` in `examples/frozen-lake.scene.js`) over one opaque water plane. It hides the body below the waterline for free.
+- Spray: droplets about .03 radius, skipped in front of the face (`faceX`), and breath or steam puffs beside the mouth, never over it.
+- `lie()` in the same scene lays a character down prone, pitched or rolling. For prone faces use `head.rotation.x=-1.25`, a camera nearly straight ahead and a look-at y around 0.
+- Before the render, compare voice against effects and music for every word (`bal.py`); lower effects that land on a word instead of between words.
+- `join3.py` now accepts a padded last chunk that got cut off.
