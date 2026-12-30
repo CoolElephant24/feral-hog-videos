@@ -57,9 +57,12 @@
   "hook": "If a tornado hits while you're on the highway, do NOT hide under an overpass",
   "do_instead": "Get to a sturdy building; last resort, a low ditch",
   "score": 27,
-  "done": false,
+  "done": true,
   "cold_open": "That's a tornado. And you're in a minivan.",
-  "claimed": "2026-12-30 7 PM slot"
+  "claimed": "2026-12-30 7 PM slot",
+  "date": "2026-12-30",
+  "youtube": "https://www.youtube.com/shorts/NKbu4QNhtqM",
+  "tiktok": "scheduled in Chime for 2026-12-30 19:00 (post b924dde6), add the link once live"
  },
  {
   "name": "car-in-lake",

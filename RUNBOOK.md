@@ -150,3 +150,9 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - Two-shots next to a prop on a counter: hero at x about .6, camera at least 2 units back (z about 2) and looking at x about .1, or the hero gets cut off at the right edge. The hog fits fully in frame at z about -.95.
 - `blaze()` in `examples/microwave-fire.scene.js` is the fire as a character with a face. Its face sits low, so look at y about .5 to .7 to lift it above the caption.
 - Plain studio backgrounds go blank during a whip-pan and count as duplicate frames: turn on `cyc.ray`.
+- Tornado advice (checked 30 December 2026 with Ready.gov, CDC, NWS Norman, NSSL): never under an overpass; drive out of its path at a right angle only if it is far off and traffic is light, never race it; best is a sturdy building, lowest floor, inside room; last resort is parked out of the traffic lanes, belted, head below the windows and covered, or flat in ground clearly lower than the road. No spot in a car is truly safe, so say that in the description.
+- `prep.py` can hang a pause on the wrong side of a short word, so a caption shows about 0.3 s early. Before the render, list the words whose start lies in silence (RMS under -45 dB for 80 ms or more) and move them in `timing.json`.
+- Indoor sets: make side walls and floor run at least 20 units toward and past the camera, or a whip-pan shows a dark gap.
+- Patch `scene.js` with a script that stops on a missed match, and look at a still before re-rendering a segment.
+- `mix.py` takes over a minute while the render runs: give the command a long timeout.
+- `examples/tornado-highway.scene.js` has a hollow minivan with a cutaway door (`duck()`), a stacked-disc tornado with faces (`twist()`), wind streaks (`gust()`), an overpass, a ditch and Gary the pigeon. Gary was this video's guest: give the next one its own co-star.
