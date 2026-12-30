@@ -135,9 +135,12 @@
   "hook": "If the microwave catches fire while you're in the kitchen, do NOT open the door",
   "do_instead": "Keep it shut, unplug it if safe",
   "score": 24,
-  "done": false,
+  "done": true,
   "cold_open": "Your burrito is on fire!",
-  "claimed": "2026-12-30 4 PM slot"
+  "claimed": "2026-12-30 4 PM slot",
+  "date": "2026-12-30",
+  "youtube": "https://www.youtube.com/shorts/x9YCfr_4b1M",
+  "tiktok": "scheduled in Chime for 2026-12-30 16:00 (post 884a9166), add the link once live"
  },
  {
   "name": "coaster-stops",

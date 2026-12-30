@@ -146,3 +146,7 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - `lie()` in the same scene lays a character down prone, pitched or rolling. For prone faces use `head.rotation.x=-1.25`, a camera nearly straight ahead and a look-at y around 0.
 - Before the render, compare voice against effects and music for every word (`bal.py`); lower effects that land on a word instead of between words.
 - `join3.py` now accepts a padded last chunk that got cut off.
+- Microwave advice (checked 30 December 2026 with USFA, NIH, Oregon State Fire Marshal, Illinois Extension): door shut, turn it off, unplug only if safe, don't open until the fire is completely out, if it doesn't go out get out and call 911, have it checked by a pro before using it again.
+- Two-shots next to a prop on a counter: hero at x about .6, camera at least 2 units back (z about 2) and looking at x about .1, or the hero gets cut off at the right edge. The hog fits fully in frame at z about -.95.
+- `blaze()` in `examples/microwave-fire.scene.js` is the fire as a character with a face. Its face sits low, so look at y about .5 to .7 to lift it above the caption.
+- Plain studio backgrounds go blank during a whip-pan and count as duplicate frames: turn on `cyc.ray`.
