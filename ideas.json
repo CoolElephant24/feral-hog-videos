@@ -58,7 +58,8 @@
   "do_instead": "Get to a sturdy building; last resort, a low ditch",
   "score": 27,
   "done": false,
-  "cold_open": "That's a tornado. And you're in a minivan."
+  "cold_open": "That's a tornado. And you're in a minivan.",
+  "claimed": "2026-12-30 7 PM slot"
  },
  {
   "name": "car-in-lake",
