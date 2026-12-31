@@ -116,8 +116,11 @@
   "cold_open": "Your firework is just thinking.",
   "do_instead": "Stay back, wait 20 minutes, soak it with water, never relight it",
   "score": 27,
-  "done": false,
-  "claimed": "2026-12-31 7 PM slot"
+  "done": true,
+  "claimed": "2026-12-31 7 PM slot",
+  "date": "2026-12-31",
+  "youtube": "https://www.youtube.com/shorts/8z6i3w4RHr8",
+  "tiktok": "scheduled in Chime for 2026-12-31 19:00 (post 6564418f), add the link once live"
  },
  {
   "name": "hurricane-eye",

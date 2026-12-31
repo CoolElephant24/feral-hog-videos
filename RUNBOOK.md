@@ -167,3 +167,10 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - Sounds with a late peak (click, squeak, splash) play late with `at()`. Cut them to just before the peak first: see `tr()` in `examples/car-in-lake.cues.py`.
 - `examples/car-in-lake.scene.js` has a lake cut open like an aquarium (`wet(t,height,cut)`), a dry cabin below the waterline (a depth-only lid, `LID`, plus `WALL`), a hollow hatchback with a sliding window (`inOpen()`), a lake bed (`bed()`), a swan boat (`swan()`) and the Lake as a character. Phil the catfish was this video's guest: give the next one its own co-star.
 - Nothing may dangle between a character's legs, not even a tie.
+- Firework dud advice (checked 31 December 2026 with CPSC, Wisconsin DHS, Texas A&M Forest Service): never relight, wait at least 20 minutes, then soak it in water; never lean over a firework. Pennsylvania's fire commissioner says 5 to 10 minutes, so keep the longer 20.
+- A date-tied idea (New Year's Eve fireworks) may be added to `ideas.json` and jump the queue on its day. Claim it like any other.
+- Leaning over something: turn the character about 1 rad and film from the front (`LEAN()` in `examples/firework-dud.scene.js`), or the hat hides the face.
+- After a cartoon blast use a few soot smudges, never a fully darkened face.
+- Shots under 0.7 s: use 'cut' for them and for the next shot, or whip-pans eat the whole shot.
+- A background banner at the height of tags and labels makes both unreadable: hide it in those shots.
+- `examples/firework-dud.scene.js` has a night cul-de-sac with string lights, far fireworks (`far(t)`), a near burst (`burst()`), a firework tube with a face (`TB`), a cutaway with a burning fuse (`CUT.burn()`), a hose jet, a bucket, a TV-frame overlay, a corgi, firefighters and a space set. Uncle Rick was this video's guest: give the next one its own co-star.
