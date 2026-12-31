@@ -69,9 +69,12 @@
   "hook": "If your car goes into a lake while you're driving home, do NOT open the door",
   "do_instead": "Seatbelt off, window down, climb out right away",
   "score": 27,
-  "done": false,
+  "done": true,
   "cold_open": "Your car is a submarine now!",
-  "claimed": "2026-12-31 4 PM slot"
+  "claimed": "2026-12-31 4 PM slot",
+  "date": "2026-12-31",
+  "youtube": "https://www.youtube.com/shorts/PtDLdbSIEf0",
+  "tiktok": "scheduled in Chime for 2026-12-31 16:00 (post 30e2b700), add the link once live"
  },
  {
   "name": "falling-elevator",
@@ -218,5 +221,85 @@
   "score": 19,
   "done": false,
   "cold_open": "You can't move your arms. That's bad."
+ },
+ {
+  "name": "flooded-road",
+  "hook": "If the road is flooded while you're driving home, do NOT drive through it",
+  "do_instead": "Turn around, find another way",
+  "score": 25,
+  "done": false,
+  "cold_open": "That's not a puddle!"
+ },
+ {
+  "name": "bear-campsite",
+  "hook": "If a black bear walks into your campsite, do NOT run",
+  "do_instead": "Stand tall, back away slowly, make noise (check black bear vs grizzly advice)",
+  "score": 25,
+  "done": false,
+  "cold_open": "There's a bear in your tent!"
+ },
+ {
+  "name": "lightning-golf",
+  "hook": "If lightning starts while you're on the golf course, do NOT hide under a tree",
+  "do_instead": "Get inside a building or a hard-top car",
+  "score": 24,
+  "done": false,
+  "cold_open": "Your hair is standing up. Bad sign."
+ },
+ {
+  "name": "escalator-shoe",
+  "hook": "If your shoe gets stuck in the escalator at the mall, do NOT yank it out by hand",
+  "do_instead": "Hit the emergency stop button, step out of the shoe (verify)",
+  "score": 23,
+  "done": false,
+  "cold_open": "The escalator is eating your shoe!"
+ },
+ {
+  "name": "brakes-fail",
+  "hook": "If your brakes fail while you're going downhill, do NOT turn the engine off",
+  "do_instead": "Pump the brakes, shift to a lower gear, ease on the parking brake",
+  "score": 23,
+  "done": false,
+  "cold_open": "Your brakes just quit. On a mountain."
+ },
+ {
+  "name": "bees-swarm",
+  "hook": "If bees chase you while you're at a picnic, do NOT jump in the pool",
+  "do_instead": "Run in a straight line and get indoors",
+  "score": 23,
+  "done": false,
+  "cold_open": "You just made four thousand enemies!"
+ },
+ {
+  "name": "dryer-fire",
+  "hook": "If the dryer catches fire while you're doing laundry, do NOT open the door",
+  "do_instead": "Shut it off if safe, get out, call 911",
+  "score": 22,
+  "done": false,
+  "cold_open": "Your socks are on fire!"
+ },
+ {
+  "name": "avalanche-ski",
+  "hook": "If an avalanche starts while you're skiing, do NOT try to outrun it straight down",
+  "do_instead": "Move to the side, then fight to stay on top, clear an air pocket",
+  "score": 22,
+  "done": false,
+  "cold_open": "The mountain is chasing you!"
+ },
+ {
+  "name": "hot-air-balloon",
+  "hook": "If your hot air balloon comes in for a hard landing, do NOT jump out early",
+  "do_instead": "Face away from the direction of travel, knees bent, hold on, stay in the basket",
+  "score": 21,
+  "done": false,
+  "cold_open": "You're landing in a cow!"
+ },
+ {
+  "name": "vending-machine",
+  "hook": "If the vending machine keeps your chips, do NOT shake it",
+  "do_instead": "Walk away, call the number on it; tipping machines crush people",
+  "score": 21,
+  "done": false,
+  "cold_open": "It ate your two dollars!"
  }
 ]
