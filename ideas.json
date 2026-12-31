@@ -62,7 +62,7 @@
   "claimed": "2026-12-30 7 PM slot",
   "date": "2026-12-30",
   "youtube": "https://www.youtube.com/shorts/NKbu4QNhtqM",
-  "tiktok": "scheduled in Chime for 2026-12-30 19:00 (post b924dde6), add the link once live"
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7725282625547439373"
  },
  {
   "name": "car-in-lake",
@@ -144,7 +144,7 @@
   "claimed": "2026-12-30 4 PM slot",
   "date": "2026-12-30",
   "youtube": "https://www.youtube.com/shorts/x9YCfr_4b1M",
-  "tiktok": "scheduled in Chime for 2026-12-30 16:00 (post 884a9166), add the link once live"
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7725235746969275662"
  },
  {
   "name": "coaster-stops",
@@ -152,7 +152,8 @@
   "do_instead": "Stay strapped in, wait for staff",
   "score": 23,
   "done": false,
-  "cold_open": "You're stuck two hundred feet up!"
+  "cold_open": "You're stuck two hundred feet up!",
+  "claimed": "2026-12-31 1 PM slot"
  },
  {
   "name": "rip-current",
@@ -172,7 +173,7 @@
   "claimed": "2026-12-30 1 PM slot",
   "date": "2026-12-30",
   "youtube": "https://www.youtube.com/shorts/_pxEMmp8908",
-  "tiktok": "scheduled in Chime for 2026-12-30 13:00 (post 72f5b568), add the link once live"
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7725191130932890893"
  },
  {
   "name": "grease-fire",
