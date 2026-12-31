@@ -70,7 +70,8 @@
   "do_instead": "Seatbelt off, window down, climb out right away",
   "score": 27,
   "done": false,
-  "cold_open": "Your car is a submarine now!"
+  "cold_open": "Your car is a submarine now!",
+  "claimed": "2026-12-31 4 PM slot"
  },
  {
   "name": "falling-elevator",
