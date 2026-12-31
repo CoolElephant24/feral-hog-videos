@@ -156,3 +156,8 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - Patch `scene.js` with a script that stops on a missed match, and look at a still before re-rendering a segment.
 - `mix.py` takes over a minute while the render runs: give the command a long timeout.
 - `examples/tornado-highway.scene.js` has a hollow minivan with a cutaway door (`duck()`), a stacked-disc tornado with faces (`twist()`), wind streaks (`gust()`), an overpass, a ditch and Gary the pigeon. Gary was this video's guest: give the next one its own co-star.
+- Stuck roller coaster advice (checked 31 December 2026 with Indiana Department of Homeland Security, New York State Department of Labor, Hong Kong EMSD, Thorpe Park): stay seated, keep the restraint on, hands and feet inside, wait for the ride to start again or for staff to give instructions. A stop is often an automatic safety measure.
+- `sil.py` lists words that start in silence and all pauses. Run it after `prep.py`, move those words in `timing.json`, and keep the start times rising. It misses words with a decaying tail, so also compare each pause end with the next word.
+- `cue()` drops hyphens: "flip-flops" is `flipflops`, "eighty-one" is `eightyone`.
+- Ribbons and scarves on a curve: the three axes must be right-handed (width = tangent x normal), or the pieces turn into slanted fins.
+- `examples/coaster-stops.scene.js` has a track with a tabulated path (`at(s)`), a train that follows it (`train(s0)`), riders fixed to a car (`on()`), a park 42 units below, a camera that travels with the train (`follow()`) and photos the scene takes of itself (`RT()`). Doris the knitting grandma was this video's guest: give the next one its own co-star.

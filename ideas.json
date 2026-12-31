@@ -151,7 +151,10 @@
   "hook": "If the roller coaster stops while you're at the top, do NOT unbuckle",
   "do_instead": "Stay strapped in, wait for staff",
   "score": 23,
-  "done": false,
+  "done": true,
+  "date": "2026-12-31",
+  "youtube": "https://www.youtube.com/shorts/9Ixm_V-evng",
+  "tiktok": "scheduled in Chime for 2026-12-31 13:00 (post 5ceb9838), add the link once live",
   "cold_open": "You're stuck two hundred feet up!",
   "claimed": "2026-12-31 1 PM slot"
  },
