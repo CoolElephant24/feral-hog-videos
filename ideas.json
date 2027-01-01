@@ -74,7 +74,7 @@
   "claimed": "2026-12-31 4 PM slot",
   "date": "2026-12-31",
   "youtube": "https://www.youtube.com/shorts/PtDLdbSIEf0",
-  "tiktok": "scheduled in Chime for 2026-12-31 16:00 (post 30e2b700), add the link once live"
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7725607067926514957"
  },
  {
   "name": "falling-elevator",
@@ -120,7 +120,7 @@
   "claimed": "2026-12-31 7 PM slot",
   "date": "2026-12-31",
   "youtube": "https://www.youtube.com/shorts/8z6i3w4RHr8",
-  "tiktok": "scheduled in Chime for 2026-12-31 19:00 (post 6564418f), add the link once live"
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7725653955493104910"
  },
  {
   "name": "ocean-pulls-back",
@@ -154,7 +154,7 @@
   "done": true,
   "date": "2026-12-31",
   "youtube": "https://www.youtube.com/shorts/9Ixm_V-evng",
-  "tiktok": "scheduled in Chime for 2026-12-31 13:00 (post 5ceb9838), add the link once live",
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7725561776015789326",
   "cold_open": "You're stuck two hundred feet up!",
   "claimed": "2026-12-31 1 PM slot"
  },
@@ -176,7 +176,8 @@
   "do_instead": "Stand tall, back away slowly, make noise (check black bear vs grizzly advice)",
   "score": 25,
   "done": false,
-  "cold_open": "Wake up! There's a bear in your damn tent!"
+  "cold_open": "Wake up! There's a bear in your damn tent!",
+  "claimed": "2027-01-01 1 PM slot"
  },
  {
   "name": "vending-machine",
