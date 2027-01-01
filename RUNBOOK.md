@@ -80,6 +80,8 @@ Then call `ch(0)`, `ch(1)` ... each in its own call with `_save_result_to_file: 
 
 `python3 prep.py 64` trims pauses to a 64-second read and writes `voice.wav` and `timing.json`. It snaps words to the real speech onsets; use the times it prints.
 
+Then get exact word times with forced alignment (since 1 January 2027, replaces fixing times by hand): `pip install --break-system-packages pocketsphinx`, `python3 align.py 2>&1 | grep -v INFO`, and `python3 settime.py` to write them to `timing.json` and trim the tail. Words it calls "missing" need a line with their sounds in `align.py` (see `brenda`, `clingy`).
+
 ## 5. Scene
 `engine.js` holds the renderer, characters, faces, hog, effects, camera easing, whip-pans, captions and stickers. Do not redraw those. Write a new `scene.js`; `examples/elevator.scene.js` shows the whole pattern (set, props, `base(t)`, poses, shots, `start()`), and `examples/gas-pump.scene.js` has an outdoor set with cars, buildings and snow to borrow from.
 - `shot(cue('phrase')-D,'whip'|'cut',[[u,[camera],[look at],fov,ease],...],(s,u,d,t)=>{...},{still:1})`. s = seconds into the shot, u = 0 to 1, t = video time.
@@ -196,3 +198,9 @@ On the `kit` branch (`git pull --rebase` first, another run may have pushed): se
 - Shots under 0.7 s: use 'cut' for them and for the next shot, or whip-pans eat the whole shot.
 - A background banner at the height of tags and labels makes both unreadable: hide it in those shots.
 - `examples/firework-dud.scene.js` has a night cul-de-sac with string lights, far fireworks (`far(t)`), a near burst (`burst()`), a firework tube with a face (`TB`), a cutaway with a burning fuse (`CUT.burn()`), a hose jet, a bucket, a TV-frame overlay, a corgi, firefighters and a space set. Uncle Rick was this video's guest: give the next one its own co-star.
+- Black bear advice (checked 1 January 2027 with the National Park Service, BearWise, Minnesota DNR, Great Smoky Mountains): don't run (they do 30 mph), stay together and look big, talk low and calm, back away slowly facing it, leave it a way out, get loud from a safe distance, stand your ground and use bear spray if it comes closer, fight back at the face and muzzle if it attacks, never play dead. Grizzlies differ, so say "black bear" on screen. Food in a locked car or bear canister, never in the tent.
+- A bear or any round character with both paws on its chest looks like something else. Keep the arms down, waving or holding a prop.
+- Visibility set to false inside one shot (legs in a sleeping bag) leaks into later shots: switch it back on in `base()`.
+- Someone lying on their back: camera high (y about 4 to 5), look-at point near the floor, so the face lands above the caption.
+- Chaser and runner only read when side by side in the frame: runner at x .5, chaser at x -.5 and about 2 units behind, never in one line with the camera.
+- `examples/bear-in-tent.scene.js` has a pine forest camp, an open tent (`TENT`, `wide()`, `DECO`), a bear with moods that stands, sits and runs (`BR`, `BQ`, `GZ` the grizzly), pants that run off on their own (`PN`), a fluff suit, a hot dog bun, a snail, a radio booth, a drum kit, a boxing ring, a car with an open trunk, sleeping bags, a beach and a ray studio for cutaways (`studio()`). Brenda the bear was this video's guest: give the next one its own co-star.

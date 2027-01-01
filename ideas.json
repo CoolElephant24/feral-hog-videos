@@ -175,9 +175,13 @@
   "hook": "If a black bear walks into your campsite, do NOT run",
   "do_instead": "Stand tall, back away slowly, make noise (check black bear vs grizzly advice)",
   "score": 25,
-  "done": false,
+  "done": true,
   "cold_open": "Wake up! There's a bear in your damn tent!",
-  "claimed": "2027-01-01 1 PM slot"
+  "claimed": "2027-01-01 1 PM slot",
+  "date": "2027-01-01",
+  "meme": "she's not fat, she's fluffy",
+  "youtube": "uploaded in Chime, public 2027-01-01 13:00 (post 95bc6e10), add the link once known",
+  "tiktok": "scheduled in Chime for 2027-01-01 13:00 (post 9579a7d0), add the link once live"
  },
  {
   "name": "vending-machine",
