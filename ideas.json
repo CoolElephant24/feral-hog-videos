@@ -188,9 +188,13 @@
   "hook": "If the vending machine keeps your chips, do NOT shake it",
   "do_instead": "Walk away, call the number on it; tipping machines crush people",
   "score": 21,
-  "done": false,
-  "cold_open": "You're about to lose a fight to a vending machine!",
-  "claimed": "2027-01-01 4 PM slot"
+  "done": true,
+  "cold_open": "That vending machine is about to flatten your ass!",
+  "claimed": "2027-01-01 4 PM slot",
+  "date": "2027-01-01",
+  "meme": "you'll get it in 2027 (the 2027 bird countdown, used as a refund joke)",
+  "youtube": "https://www.youtube.com/shorts/XYmIIU87PtU",
+  "tiktok": "scheduled in Chime for 2027-01-01 16:00 (post 35f32d25), add the link once live"
  },
  {
   "name": "blizzard-highway",
