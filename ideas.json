@@ -201,9 +201,13 @@
   "hook": "If a blizzard traps you while you're on the highway, do NOT walk for help",
   "do_instead": "Stay with the car, keep the exhaust clear of snow",
   "score": 21,
-  "done": false,
+  "done": true,
   "cold_open": "Get back in the damn car!",
-  "claimed": "2027-01-01 7 PM slot"
+  "claimed": "2027-01-01 7 PM slot",
+  "date": "2027-01-01",
+  "meme": "me entering 2027 (poking the door open with a broom and a candle)",
+  "youtube": "held on 2027-01-01 (Chime's shared uploads were used up by 6:13 AM); set to upload 2027-01-02 01:10 and go public 10:00 (post e2ccf955), add the link once live",
+  "tiktok": "scheduled in Chime for 2027-01-01 19:00 (post 43f73aa8), add the link once live"
  },
  {
   "name": "grease-fire",
