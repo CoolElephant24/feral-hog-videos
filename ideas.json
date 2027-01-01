@@ -202,7 +202,8 @@
   "do_instead": "Stay with the car, keep the exhaust clear of snow",
   "score": 21,
   "done": false,
-  "cold_open": "Get back in the damn car!"
+  "cold_open": "Get back in the damn car!",
+  "claimed": "2027-01-01 7 PM slot"
  },
  {
   "name": "grease-fire",
