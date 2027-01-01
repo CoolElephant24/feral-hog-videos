@@ -8,7 +8,7 @@ One run = one finished 3D cartoon Short, checked, then posted publicly to YouTub
 - Format: a cold open that talks straight at the viewer (see step 3), then "[disaster] at [everyday place], do NOT [instinct]". Some videos can be a funny "can you actually do this?" question instead, such as the hog ride. US audience and US settings.
 - The hog is in every video as a funny easter egg, usually calm and eating chips. The lead is the hero in the orange puffer and teal beanie.
 - Never write "how many times did you spot the hog" or any hog-count line in a title, caption or description.
-- Voice: ElevenLabs Liam with light acting tags. More emotion, never over the top. Do not switch voices.
+- Voice: ElevenLabs Liam with light acting tags. More emotion, never over the top. Do not switch voices. Since 31 December 2026 the scripts are more aggressive: tags like [shouting], [annoyed] and [laughing] are fine in small doses.
 - Post straight to public.
 - 61 to 75 seconds, 1080x1920, 30 fps. TikTok's rewards programme needs more than 60 seconds.
 - Humour without gore. Nobody is shown injured or dead.
@@ -25,13 +25,33 @@ Open `ideas.json`, take the first with `"done": false`. Check Chime's recent and
 Search for the advice in at least two reliable sources (government agency, fire service, manufacturer, university). If they disagree with the idea, fix the script. If the advice is not solid, skip to the next idea. People may act on these videos.
 
 ## 3. Script (about 190 to 205 words)
-**Hook (owner's request, 27 December 2026).** Do not open with "If...". Open with a cold open of 3 to 8 words that drops the viewer into it, as if it is happening to them right now: "You're drunk as shit!", "Your burrito is on fire!", "The ocean just left." Shouted or deadpan, funny or alarming, understood with no context, with the matching visual already happening in frame 0. The "do NOT" line follows by about second 4. Each idea in `ideas.json` has a `cold_open`; use it or beat it. Never open two videos the same way.
+**Style: turned up (owner's request, 31 December 2026).** The owner wants more aggressive hooks, and the whole video a bit more unhinged and closer to what is popular right now. Still real information: the steps stay correct and easy to follow. The chaos goes around them, never into them.
 
-**Swearing.** Allowed for a laugh, one mild swear in a video at most ("shit", "damn", "dumbass"), and not in every video. No f-word, no slurs. Say it out loud but show it as "sh*t" in the on-screen caption, because the opening frame can become the thumbnail. Never swear in a title, description, TikTok caption or hashtag: YouTube limits ads for that.
+**What the numbers say (31 December 2026).** TikTok viewers leave after 10 to 17 seconds on average, and only 3 to 15 percent finish. On YouTube the gas pump (77% watched) and elevator (74%) held people best and the hog DUI (56%) worst. Likely lesson from a small sample: the danger has to be crystal clear at once, and a swear alone does not hold anyone. About half the YouTube viewers are 25 to 44, so jokes must land without knowing teen slang.
+
+**Hook.** Yell at the viewer as if they are about to do the dumb thing right now: an order, an accusation or a roast, 3 to 9 words. "PUT THE WATER DOWN!", "That's not a puddle, dumbass!", "Get back in the damn car!" It must name or show the danger by itself. Frame 0 is already mid-disaster: faces screaming, things flying, camera moving. Never open with "If...", a greeting or a calm shot. Each idea has a `cold_open`; use it or beat it. Never open two videos the same way. Roast the choice, never looks, weight, race, gender, religion, disability or any group. No threats, no "kill yourself" jokes.
+
+**First 15 seconds.** Hook by second 2, the "do NOT" line by second 4, the biggest visual gag of the dumb choice going wrong by second 8 to 10, and at second 12 to 15 a tease for what is coming ("step two is the one everybody screws up"). A new shot about every second. No background explaining here.
+
+**Unhinged, all the way through.** At least three of these per video, different from the last two videos:
+- a hard cutaway under 2 seconds to something absurd (fake commercial, courtroom, nature documentary, text thread, one-star review)
+- the disaster or an object has a face and talks trash
+- the hog does something insane with total calm, and nobody mentions it
+- a running joke that gets worse three times
+- a sudden freeze and silence, then the worst possible reaction
+- the narrator loses patience with the viewer for one line
+Energy goes up, not just volume: mix yelling with deadpan, because nonstop yelling sounds fake and the owner hates fake. Use at most three shouted lines.
+
+**Memes.** Every run spends one or two searches on what is trending this week, picks ONE meme format, and turns it into a gag of 1 to 4 seconds with our own characters. It has to be funny to someone who has never seen the meme. If nothing fits, leave it out: a forced or stale meme is worse than none. At most two slang words per video. Nothing older than about a month unless it is a classic. Never use trending audio or songs, real people's names, faces or voices, characters from films, shows, anime or games, brand logos, politics, tragedies, or memes that mock a group. Log the meme used in `ideas.json` as `"meme"` and don't use one twice within two weeks.
+Checked 31 December 2026, good until about 14 January 2027: a chubby pet insisting it isn't fat, it's fluffy (made for the hog); "2027 is my year" falling apart at once, and "I'm locking in" by someone who clearly isn't; "what's your wish for 2027?"; boss versus new guy skits; a phone app asking for insane permissions; "we're keeping you niche" comments; "in my hood, everybody has one except me".
+
+**Swearing.** Mild swears are fine and help the tone: up to three in a video ("shit", "damn", "ass", "dumbass", "hell", "pissed off"), one of them may be in the hook. Not needed in every video. No f-word, no slurs. Say it out loud but show "shit" as "sh*t" in the caption, because the opening frame can become the thumbnail. Never swear in a title, description, TikTok caption or hashtag: YouTube limits ads for that.
+
+**Steps stay clean.** Say each real step once in plain words with the matching picture, and put the joke after it, not inside it. Never let a joke read as the opposite advice.
 
 **Drunk or high topics.** TikTok keeps videos that show heavy drinking or talk about drugs out of the For You feed. So the character is already drunk (wobbly, dizzy face): never show drinking, bottles or drugs. Skip "high" topics. Adults only, and the joke always lands on "get a ride".
 
-Then: why the instinct feels right, what goes wrong if you do it (biggest visual gag here), the real steps as "One. Two. Three.", a second common mistake with a "Don't!" beat, a four-part recap, and an ending ("Because remember...") that runs straight back into the first line. Short sentences, a joke every 5 to 8 seconds, spoken English.
+**Order.** Hook, "do NOT" line, what goes wrong if you do it (biggest visual gag), tease, one short line on why the instinct feels right, the real steps as "One. Two. Three.", a second common mistake with a "Don't!" beat, a four-part recap, and an ending ("Because remember...") that runs straight back into the first line. Short sentences, a joke every 4 to 5 seconds, spoken English.
 
 ## 4. Voice and sound effects
 `COMPOSIO_MULTI_EXECUTE_TOOL` with `sync_response_to_workbench: true` and `_save_result_to_file: true`:
@@ -104,6 +124,8 @@ If a run is so late that its slot has passed or is under 15 minutes away, use th
 Description: one line repeating the hook, the real steps in short lines, a note that official advice comes first (for law topics: "laws vary by state, not legal advice"), then 3 to 5 hashtags. No hog-count line.
 
 ## 9. Save
+The 1:41 AM run also reads Chime's `get_insights` for YouTube and TikTok (7 days) and adds one dated line to `stats.md`: the best and worst video by percent watched, what their hooks were, and what to try next. Read `stats.md` before writing a script.
+
 On the `kit` branch (`git pull --rebase` first, another run may have pushed): set the idea to `"done": true` with the date and both links, save the scene as `examples/<name>.scene.js`, commit and push. Add a line to "Lessons" if something went wrong and got solved. When fewer than 9 ideas are left, add 10 new ones in the same format, scored on hook, US money and visual.
 
 ## Lessons

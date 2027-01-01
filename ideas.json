@@ -123,22 +123,6 @@
   "tiktok": "scheduled in Chime for 2026-12-31 19:00 (post 6564418f), add the link once live"
  },
  {
-  "name": "hurricane-eye",
-  "hook": "If a hurricane suddenly goes calm while you're at home, do NOT go outside",
-  "do_instead": "It may be the eye, so stay sheltered",
-  "score": 25,
-  "done": false,
-  "cold_open": "The hurricane stopped. That's the bad news."
- },
- {
-  "name": "tire-blowout",
-  "hook": "If your tire blows while you're on the interstate, do NOT slam the brakes",
-  "do_instead": "Hold the wheel straight, ease off the gas",
-  "score": 24,
-  "done": false,
-  "cold_open": "Your tire just exploded at seventy!"
- },
- {
   "name": "ocean-pulls-back",
   "hook": "If the ocean pulls back while you're at the beach, do NOT walk out to look",
   "do_instead": "Head for high ground immediately",
@@ -175,14 +159,6 @@
   "claimed": "2026-12-31 1 PM slot"
  },
  {
-  "name": "rip-current",
-  "hook": "If a rip current grabs you while you're at the beach, do NOT swim straight back",
-  "do_instead": "Float, then swim parallel to shore",
-  "score": 22,
-  "done": false,
-  "cold_open": "The ocean is stealing you right now!"
- },
- {
   "name": "frozen-lake",
   "hook": "If the ice breaks while you're on a frozen lake, do NOT keep going forward",
   "do_instead": "Turn back the way you came, kick, roll away",
@@ -195,116 +171,12 @@
   "tiktok": "https://www.tiktok.com/@feralhogtv/video/7725191130932890893"
  },
  {
-  "name": "grease-fire",
-  "hook": "If grease catches fire while you're cooking dinner, do NOT throw water on it",
-  "do_instead": "Heat off, slide a lid over it",
-  "score": 21,
-  "done": false,
-  "cold_open": "Your dinner is trying to kill you!"
- },
- {
-  "name": "blizzard-highway",
-  "hook": "If a blizzard traps you while you're on the highway, do NOT walk for help",
-  "do_instead": "Stay with the car, keep the exhaust clear of snow",
-  "score": 21,
-  "done": false,
-  "cold_open": "Congrats, you live in your car now!"
- },
- {
-  "name": "earthquake-store",
-  "hook": "If an earthquake hits while you're at the grocery store, do NOT run outside",
-  "do_instead": "Drop, cover, hold on, away from shelves",
-  "score": 21,
-  "done": false,
-  "cold_open": "Aisle five is trying to kill you!"
- },
- {
-  "name": "subway-smoke",
-  "hook": "If smoke fills the tunnel while you're on the subway, do NOT jump onto the tracks",
-  "do_instead": "Follow the crew, because the third rail may be live",
-  "score": 20,
-  "done": false,
-  "cold_open": "That's smoke. And you're underground!"
- },
- {
-  "name": "concert-crowd",
-  "hook": "If the crowd surges while you're at a concert, do NOT push back",
-  "do_instead": "Arms up at your chest, move diagonally with the flow",
-  "score": 19,
-  "done": false,
-  "cold_open": "You can't move your arms. That's bad."
- },
- {
-  "name": "flooded-road",
-  "hook": "If the road is flooded while you're driving home, do NOT drive through it",
-  "do_instead": "Turn around, find another way",
-  "score": 25,
-  "done": false,
-  "cold_open": "That's not a puddle!"
- },
- {
   "name": "bear-campsite",
   "hook": "If a black bear walks into your campsite, do NOT run",
   "do_instead": "Stand tall, back away slowly, make noise (check black bear vs grizzly advice)",
   "score": 25,
   "done": false,
-  "cold_open": "There's a bear in your tent!"
- },
- {
-  "name": "lightning-golf",
-  "hook": "If lightning starts while you're on the golf course, do NOT hide under a tree",
-  "do_instead": "Get inside a building or a hard-top car",
-  "score": 24,
-  "done": false,
-  "cold_open": "Your hair is standing up. Bad sign."
- },
- {
-  "name": "escalator-shoe",
-  "hook": "If your shoe gets stuck in the escalator at the mall, do NOT yank it out by hand",
-  "do_instead": "Hit the emergency stop button, step out of the shoe (verify)",
-  "score": 23,
-  "done": false,
-  "cold_open": "The escalator is eating your shoe!"
- },
- {
-  "name": "brakes-fail",
-  "hook": "If your brakes fail while you're going downhill, do NOT turn the engine off",
-  "do_instead": "Pump the brakes, shift to a lower gear, ease on the parking brake",
-  "score": 23,
-  "done": false,
-  "cold_open": "Your brakes just quit. On a mountain."
- },
- {
-  "name": "bees-swarm",
-  "hook": "If bees chase you while you're at a picnic, do NOT jump in the pool",
-  "do_instead": "Run in a straight line and get indoors",
-  "score": 23,
-  "done": false,
-  "cold_open": "You just made four thousand enemies!"
- },
- {
-  "name": "dryer-fire",
-  "hook": "If the dryer catches fire while you're doing laundry, do NOT open the door",
-  "do_instead": "Shut it off if safe, get out, call 911",
-  "score": 22,
-  "done": false,
-  "cold_open": "Your socks are on fire!"
- },
- {
-  "name": "avalanche-ski",
-  "hook": "If an avalanche starts while you're skiing, do NOT try to outrun it straight down",
-  "do_instead": "Move to the side, then fight to stay on top, clear an air pocket",
-  "score": 22,
-  "done": false,
-  "cold_open": "The mountain is chasing you!"
- },
- {
-  "name": "hot-air-balloon",
-  "hook": "If your hot air balloon comes in for a hard landing, do NOT jump out early",
-  "do_instead": "Face away from the direction of travel, knees bent, hold on, stay in the basket",
-  "score": 21,
-  "done": false,
-  "cold_open": "You're landing in a cow!"
+  "cold_open": "Wake up! There's a bear in your damn tent!"
  },
  {
   "name": "vending-machine",
@@ -312,6 +184,134 @@
   "do_instead": "Walk away, call the number on it; tipping machines crush people",
   "score": 21,
   "done": false,
-  "cold_open": "It ate your two dollars!"
+  "cold_open": "You're about to lose a fight to a vending machine!"
+ },
+ {
+  "name": "blizzard-highway",
+  "hook": "If a blizzard traps you while you're on the highway, do NOT walk for help",
+  "do_instead": "Stay with the car, keep the exhaust clear of snow",
+  "score": 21,
+  "done": false,
+  "cold_open": "Get back in the damn car!"
+ },
+ {
+  "name": "grease-fire",
+  "hook": "If grease catches fire while you're cooking dinner, do NOT throw water on it",
+  "do_instead": "Heat off, slide a lid over it",
+  "score": 21,
+  "done": false,
+  "cold_open": "PUT THE WATER DOWN!"
+ },
+ {
+  "name": "hurricane-eye",
+  "hook": "If a hurricane suddenly goes calm while you're at home, do NOT go outside",
+  "do_instead": "It may be the eye, so stay sheltered",
+  "score": 25,
+  "done": false,
+  "cold_open": "Get your ass back inside! It's a trap!"
+ },
+ {
+  "name": "avalanche-ski",
+  "hook": "If an avalanche starts while you're skiing, do NOT try to outrun it straight down",
+  "do_instead": "Move to the side, then fight to stay on top, clear an air pocket",
+  "score": 22,
+  "done": false,
+  "cold_open": "The whole damn mountain is chasing you!"
+ },
+ {
+  "name": "tire-blowout",
+  "hook": "If your tire blows while you're on the interstate, do NOT slam the brakes",
+  "do_instead": "Hold the wheel straight, ease off the gas",
+  "score": 24,
+  "done": false,
+  "cold_open": "Your tire just exploded! Do NOT touch that brake!"
+ },
+ {
+  "name": "rip-current",
+  "hook": "If a rip current grabs you while you're at the beach, do NOT swim straight back",
+  "do_instead": "Float, then swim parallel to shore",
+  "score": 22,
+  "done": false,
+  "cold_open": "Congrats, genius, the ocean is kidnapping you!"
+ },
+ {
+  "name": "earthquake-store",
+  "hook": "If an earthquake hits while you're at the grocery store, do NOT run outside",
+  "do_instead": "Drop, cover, hold on, away from shelves",
+  "score": 21,
+  "done": false,
+  "cold_open": "Stop running! The ceiling is coming down!"
+ },
+ {
+  "name": "subway-smoke",
+  "hook": "If smoke fills the tunnel while you're on the subway, do NOT jump onto the tracks",
+  "do_instead": "Follow the crew, because the third rail may be live",
+  "score": 20,
+  "done": false,
+  "cold_open": "Don't you dare touch those tracks!"
+ },
+ {
+  "name": "concert-crowd",
+  "hook": "If the crowd surges while you're at a concert, do NOT push back",
+  "do_instead": "Arms up at your chest, move diagonally with the flow",
+  "score": 19,
+  "done": false,
+  "cold_open": "Stop pushing! You're making it worse!"
+ },
+ {
+  "name": "flooded-road",
+  "hook": "If the road is flooded while you're driving home, do NOT drive through it",
+  "do_instead": "Turn around, find another way",
+  "score": 25,
+  "done": false,
+  "cold_open": "That's not a puddle, dumbass!"
+ },
+ {
+  "name": "lightning-golf",
+  "hook": "If lightning starts while you're on the golf course, do NOT hide under a tree",
+  "do_instead": "Get inside a building or a hard-top car",
+  "score": 24,
+  "done": false,
+  "cold_open": "Why is your hair standing up? MOVE!"
+ },
+ {
+  "name": "escalator-shoe",
+  "hook": "If your shoe gets stuck in the escalator at the mall, do NOT yank it out by hand",
+  "do_instead": "Hit the emergency stop button, step out of the shoe (verify)",
+  "score": 23,
+  "done": false,
+  "cold_open": "This escalator wants your whole damn foot!"
+ },
+ {
+  "name": "brakes-fail",
+  "hook": "If your brakes fail while you're going downhill, do NOT turn the engine off",
+  "do_instead": "Pump the brakes, shift to a lower gear, ease on the parking brake",
+  "score": 23,
+  "done": false,
+  "cold_open": "Your brakes just quit! On a mountain!"
+ },
+ {
+  "name": "bees-swarm",
+  "hook": "If bees chase you while you're at a picnic, do NOT jump in the pool",
+  "do_instead": "Run in a straight line and get indoors",
+  "score": 23,
+  "done": false,
+  "cold_open": "You just pissed off four thousand bees!"
+ },
+ {
+  "name": "dryer-fire",
+  "hook": "If the dryer catches fire while you're doing laundry, do NOT open the door",
+  "do_instead": "Shut it off if safe, get out, call 911",
+  "score": 22,
+  "done": false,
+  "cold_open": "Your socks are on fire, and it's YOUR fault!"
+ },
+ {
+  "name": "hot-air-balloon",
+  "hook": "If your hot air balloon comes in for a hard landing, do NOT jump out early",
+  "do_instead": "Face away from the direction of travel, knees bent, hold on, stay in the basket",
+  "score": 21,
+  "done": false,
+  "cold_open": "You're about to crash into a cow!"
  }
 ]
