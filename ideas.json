@@ -189,7 +189,8 @@
   "do_instead": "Walk away, call the number on it; tipping machines crush people",
   "score": 21,
   "done": false,
-  "cold_open": "You're about to lose a fight to a vending machine!"
+  "cold_open": "You're about to lose a fight to a vending machine!",
+  "claimed": "2027-01-01 4 PM slot"
  },
  {
   "name": "blizzard-highway",
