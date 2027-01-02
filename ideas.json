@@ -292,7 +292,8 @@
   "do_instead": "Get inside a building or a hard-top car",
   "score": 24,
   "done": false,
-  "cold_open": "Why is your hair standing up? MOVE!"
+  "cold_open": "Why is your hair standing up? MOVE!",
+  "claimed": "2027-01-02 4 PM slot"
  },
  {
   "name": "escalator-shoe",
