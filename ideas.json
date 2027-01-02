@@ -214,9 +214,13 @@
   "hook": "If grease catches fire while you're cooking dinner, do NOT throw water on it",
   "do_instead": "Heat off, slide a lid over it",
   "score": 21,
-  "done": false,
+  "done": true,
   "cold_open": "PUT THE WATER DOWN!",
-  "claimed": "2027-01-02 1 PM slot"
+  "claimed": "2027-01-02 1 PM slot",
+  "date": "2027-01-02",
+  "meme": "boss versus new guy skit (Walter the water glass vs Sid the lid)",
+  "youtube": "https://www.youtube.com/shorts/uh73qCjsCnQ",
+  "tiktok": "scheduled in Chime for 2027-01-02 13:00 (post 1a2407e4), add the link once live"
  },
  {
   "name": "hurricane-eye",
