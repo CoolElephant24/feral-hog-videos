@@ -3,7 +3,7 @@ from pocketsphinx import Decoder
 T=json.load(open('timing.json'));W=T['words']
 pcm=subprocess.run(['ffmpeg','-v','error','-i','voice.wav','-ac','1','-ar','16000','-f','s16le','-'],capture_output=True).stdout
 d=Decoder(samprate=16000,bestpath=False,beam=1e-80,wbeam=1e-60,pbeam=1e-80)
-for q,p in(('snowbank','S N OW B AE NG K'),('brenda','B R EH N D AH'),('dumber','D AH M ER'),('dumbass','D AH M AE S'),('clingy','K L IH NG IY'),('wobbles','W AA B AH L Z'),("pin's",'P IH N Z')):
+for q,p in(('snowbank','S N OW B AE NG K'),('brenda','B R EH N D AH'),('dumber','D AH M ER'),('dumbass','D AH M AE S'),('clingy','K L IH NG IY'),('wobbles','W AA B AH L Z'),("pin's",'P IH N Z'),("trevor's",'T R EH V ER Z'),('trevor','T R EH V ER'),('nachos','N AA CH OW Z')):
     if d.lookup_word(q) is None:
         d.add_word(q,p,True)
 ws=[re.sub(r"[^a-z']",'',w[0].lower()) for w in W]

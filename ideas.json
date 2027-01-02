@@ -291,9 +291,13 @@
   "hook": "If lightning starts while you're on the golf course, do NOT hide under a tree",
   "do_instead": "Get inside a building or a hard-top car",
   "score": 24,
-  "done": false,
+  "done": true,
   "cold_open": "Why is your hair standing up? MOVE!",
-  "claimed": "2027-01-02 4 PM slot"
+  "claimed": "2027-01-02 4 PM slot",
+  "date": "2027-01-02",
+  "meme": "ins and outs for 2027 (used as the recap: outs trees and golf carts, ins buildings, cars and nachos)",
+  "youtube": "uploaded through Chime for 2027-01-02 16:00 (post 8a147425), add the link once live",
+  "tiktok": "scheduled in Chime for 2027-01-02 16:00 (post 86f9354d), add the link once live"
  },
  {
   "name": "escalator-shoe",
