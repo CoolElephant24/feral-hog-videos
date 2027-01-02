@@ -320,9 +320,13 @@
   "hook": "If bees chase you while you're at a picnic, do NOT jump in the pool",
   "do_instead": "Run in a straight line and get indoors",
   "score": 23,
-  "done": false,
+  "done": true,
   "cold_open": "You just pissed off four thousand bees!",
-  "claimed": "2027-01-02 7 PM slot"
+  "claimed": "2027-01-02 7 PM slot",
+  "date": "2027-01-02",
+  "meme": "not on my 2027 bingo card (the hog has a card with nothing but BEES; also used as the recap)",
+  "youtube": "https://www.youtube.com/shorts/jUZpy5NVXu8",
+  "tiktok": "scheduled in Chime for 2027-01-02 19:00 (post 68498258), add the link once live"
  },
  {
   "name": "dryer-fire",
