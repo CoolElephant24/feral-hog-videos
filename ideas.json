@@ -321,7 +321,8 @@
   "do_instead": "Run in a straight line and get indoors",
   "score": 23,
   "done": false,
-  "cold_open": "You just pissed off four thousand bees!"
+  "cold_open": "You just pissed off four thousand bees!",
+  "claimed": "2027-01-02 7 PM slot"
  },
  {
   "name": "dryer-fire",
