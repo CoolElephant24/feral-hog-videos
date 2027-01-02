@@ -181,7 +181,7 @@
   "date": "2027-01-01",
   "meme": "she's not fat, she's fluffy",
   "youtube": "https://www.youtube.com/shorts/EqQZtprtukY",
-  "tiktok": "scheduled in Chime for 2027-01-01 13:00 (post 9579a7d0), add the link once live"
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7725932528434941197"
  },
  {
   "name": "vending-machine",
@@ -194,7 +194,7 @@
   "date": "2027-01-01",
   "meme": "you'll get it in 2027 (the 2027 bird countdown, used as a refund joke)",
   "youtube": "https://www.youtube.com/shorts/XYmIIU87PtU",
-  "tiktok": "scheduled in Chime for 2027-01-01 16:00 (post 35f32d25), add the link once live"
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7725978158771588366"
  },
  {
   "name": "blizzard-highway",
@@ -206,8 +206,8 @@
   "claimed": "2027-01-01 7 PM slot",
   "date": "2027-01-01",
   "meme": "me entering 2027 (poking the door open with a broom and a candle)",
-  "youtube": "held on 2027-01-01 (Chime's shared uploads were used up by 6:13 AM); set to upload 2027-01-02 01:10 and go public 10:00 (post e2ccf955), add the link once live",
-  "tiktok": "scheduled in Chime for 2027-01-01 19:00 (post 43f73aa8), add the link once live"
+  "youtube": "https://www.youtube.com/shorts/MjoGb-63oyc",
+  "tiktok": "https://www.tiktok.com/@feralhogtv/video/7726024581579820319"
  },
  {
   "name": "grease-fire",
@@ -215,7 +215,8 @@
   "do_instead": "Heat off, slide a lid over it",
   "score": 21,
   "done": false,
-  "cold_open": "PUT THE WATER DOWN!"
+  "cold_open": "PUT THE WATER DOWN!",
+  "claimed": "2027-01-02 1 PM slot"
  },
  {
   "name": "hurricane-eye",
